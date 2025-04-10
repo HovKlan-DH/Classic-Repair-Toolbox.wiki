@@ -155,7 +155,7 @@ Path and filename to the pinout image file.
 The image format should be either `JPG`, `PNG` or `GIF`.
 Use **relative** path from the executable file.
 
-## Worksheet: Component Local files
+## Worksheet: Component local files
 
 Component local files will show in both the `Overview` tab and the component information popup in _CRT_.
 It is a local file specifically for this component - e.g. a datasheet or technical documentation.
