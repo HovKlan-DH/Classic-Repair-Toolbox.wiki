@@ -193,7 +193,7 @@ Components URL
 
 The URL will be opened in your default browser.
 
-Worksheet: Board local files
+## Worksheet: Board local files
 
 Board local files will show in the `Ressources` tab in _CRT_.
 It is meant as a general documentation for the board - e.g. generic diagnosing or troubleshooting.
