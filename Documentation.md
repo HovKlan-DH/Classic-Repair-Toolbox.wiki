@@ -62,7 +62,7 @@ Defines if the schematic image should be shown in _CRT_.
 Exact same name as shown in the thumbnail label.
 Keep the name short, so it can fit in the label.
 A schematic name must be unique.
-Also, the name is referenced in the sheet `Component highlights`.
+Also, the name is referenced in the worksheet `Component highlights`.
 
 ### Column: Schematic image file
 
@@ -120,6 +120,116 @@ One line only!
 This is probably the hardest part of the data, because you need to have not to little and not too much information here.
 Should have data that is relevant when working with the hardware, but not too much informational data.
 You can have multi-lines here (`ALT`+`ENTER`).
+
+## Worksheet: Component highlights
+
+### Column: Schematic name
+
+Direct reference from the `Board schematics` worksheet.
+
+### Column: Board label
+
+Direct reference from the `Components` worksheet.
+
+### Column: X / Y / Width / Height
+
+Location and dimension of rectangle.
+Should be integer values.
+
+`View documentation for ... labelling???`
+
+## Worksheet: Component images
+
+### Column: Board label
+
+Direct reference from the `Components` worksheet.
+As-of now there can only be one image per component.
+
+### Column: Name
+
+Actually not used for anything, but just to visualize that this is the pinout image.
+A pinout image should ideally show the legs and what is their input/output.
+
+### Column: File
+Path and filename to the pinout image file.
+The image format should be either `JPG`, `PNG` or `GIF`.
+Use **relative** path from the executable file.
+
+## Worksheet: Component Local files
+
+Component local files will show in both the `Overview` tab and the component information popup in _CRT_.
+It is a local file specifically for this component - e.g. a datasheet or technical documentation.
+
+### Column: Board label
+
+Direct reference from the `Components` worksheet.
+You can have multiple local files per component, so the board label is allowed to duplicate.
+
+### Column: Name
+
+Name for the file that will be shown in _CRT_.
+
+### Column: File
+
+Path and filename to the local file.
+The local file will be opened in whatever default application you have for the extension.
+Use **relative** path from the executable file.
+
+## Worksheet: Component links
+
+Component URLs will show in both the `Overview` tab and the component information popup in _CRT_.
+It is a URL specifically for this component - e.g. a technical documentation or troubleshooting references.
+
+### Column: Board label
+
+Direct reference from the `Components` worksheet.
+You can have multiple links per component, so the board label is allowed to duplicate.
+
+### Column: Name
+
+Name for the link that will be shown in _CRT_.
+
+Components URL
+
+The URL will be opened in your default browser.
+
+Worksheet: Board local files
+
+Board local files will show in the `Ressources` tab in _CRT_.
+It is meant as a general documentation for the board - e.g. generic diagnosing or troubleshooting.
+
+### Column: Category
+
+What kind of file is this - some examples are `Troubleshooting`, `Technical documentation` or alike.
+You can have multiple local files per category, so the category name is allowed to duplicate.
+
+### Column: Name
+
+Name for the file that will be shown in _CRT_.
+
+### Column: File
+
+Path and filename to the local file.
+The local file will be opened in whatever default application you have for the extension.
+Use **relative** path from the executable file.
+
+## Worksheet: Board links
+
+Board URLs will show in the `Ressources` tab in _CRT_.
+It is meant as a general documentation for the board - e.g. generic diagnosing or troubleshooting.
+
+### Column: Category
+
+What kind of URL is this - some examples are `Troubleshooting`, `Technical documentation` or alike.
+You can have multiple URLs per category, so the category name is allowed to duplicate.
+
+### Column: Name
+
+Name for the link that will be shown in _CRT_.
+
+### Column: URL
+
+The URL will be opened in your default browser.
 
 # Common shared considerations for Excel data files
 
