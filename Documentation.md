@@ -1,5 +1,3 @@
-**DRAFT - ONGOING - WILL BE UPDATED!**
-
 Welcome to the _Commodore-Repair-Toolbox_ (_CRT_ henceforward) documentation.
 
 The documentation covered here, will be for the Excel data files and how to label components for highlighting.
