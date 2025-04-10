@@ -27,8 +27,8 @@ Defines if the hardware/board should be shown in _CRT_.
 
 ### Column: Hardware name in drop-down
 
-Exact same name as shown in the `Hardware` drop-down in _CRT_.
-The same hardware name can be represented on multiple rows, if it has different boards.
+Exact same name as shown in the `Hardware` drop-down in _CRT_.\
+The same hardware name can be represented on multiple rows, if it has different boards.\
 Keep the name short, so it can fit in the drop-down.
 
 ### Column: Board name in drop-down
