@@ -10,6 +10,9 @@ _CRT_ has several data files, where it will read its various information from, l
 * Level 2 (multiple files)
   * Hardware/board specific Excel data file having all detailed information about the hardware/board
 
+> [!CAUTION]
+> Please do note that the data files have not yet reached its final maturity level, and by then its format _could_ change in a nearby future release!
+
 
 # Main Excel data file format
 
@@ -135,7 +138,7 @@ Direct reference from the `Components` worksheet.
 Location and dimension of rectangle.\
 Should be integer values.
 
-`View documentation for ... labelling???`
+View [Introduction to labelling](https://github.com/HovKlan-DH/Commodore-Repair-Toolbox/wiki/Documentation#introduction-to-labelling) for how to create this data.
 
 ## Worksheet: Component images
 
@@ -239,12 +242,6 @@ There are a few important things to know generally for these Excel files.
   * If you have the answer for this, please let me know
 * No formatting will be carried over from Excel to _CRT_
   * E.g. a bold or colored text will only show the raw text
-
-
-The _Commodore-Repair-Toolbox_ (_CRT_ henceforward) documentation covered in this chapter, will be for how to add or modify your own data.
-
-> [!CAUTION]
-> Please do note that the data files have not yet reached its final maturity level, and by then its format _could_ change in a nearby future release!
 
 
 # Introduction to labelling
