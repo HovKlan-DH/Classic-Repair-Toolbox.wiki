@@ -1,12 +1,13 @@
 Welcome to the _Commodore-Repair-Toolbox_ (_CRT_ henceforward) documentation.
 
+
 # Introduction to data files
 
 _CRT_ has several data files, where it will read its various information from, like hardware, board, components, highlights and schematic images etc. The data files are all Excel, which is used as the data format, as this is fairly straightforward for the most to work with. Though there can be many Excel files, it has only two levels:
 
 * Level 1 (one file only)
   * Main Excel data file with references for specific hardware/board data files
-* Level 2 (many files)
+* Level 2 (multiple files)
   * Hardware/board specific Excel data file having all detailed information about the hardware/board
 
 
