@@ -11,7 +11,7 @@ _CRT_ has several data files, where it will read its various information from, l
   * Hardware/board specific Excel data file having all detailed information about the hardware/board
 
 > [!CAUTION]
-> Please do note that the data files have not yet reached its final maturity level, and by then its format _could_ change in a nearby future release!
+> Please do note that the data files have not yet reached its final maturity level, and by then its format _could_ change in a nearby future release! Only relevant if you do your own data modification.
 
 
 # Main Excel data file format
