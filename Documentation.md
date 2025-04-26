@@ -19,11 +19,11 @@ _CRT_ has several data files, where it will read its various information from, l
 The level 1, main, data file is located in the same directory as the executable file and is named `Commodore-Repair-Toolbox.xlsx`.\
 The Excel file has only one worksheet, so it is pretty simple.
 
-## Worksheet: **Hardware & Board**
+## Worksheet: "**Hardware & Board**"
 
 These are the columns and how to understand them.
 
-### Column: **Active**
+### Column: "**Active**"
 
 Defines if the hardware/board should be shown in _CRT_.\
 **0** equals it will _not_ be shown.\
