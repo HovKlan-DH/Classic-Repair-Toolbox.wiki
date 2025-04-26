@@ -19,29 +19,29 @@ _CRT_ has several data files, where it will read its various information from, l
 The level 1, main, data file is located in the same directory as the executable file and is named `Commodore-Repair-Toolbox.xlsx`.\
 The Excel file has only one worksheet, so it is pretty simple.
 
-## Worksheet: "**Hardware & Board**"
+## Worksheet: "Hardware & Board"
 
 These are the columns and how to understand them.
 
-### Column: "**Active**"
+### Column: "Active"
 
 Defines if the hardware/board should be shown in _CRT_.\
 **0** equals it will _not_ be shown.\
 **1** equals it _will_ be shown.
 
-### Column: Hardware name in drop-down
+### Column: "Hardware name in drop-down"
 
-Exact same name as shown in the `Hardware` drop-down in _CRT_.\
+Exact same name as shown in the `Hardware` drop-down field in _CRT_.\
 The same hardware name can be represented on multiple rows, if it has different boards.\
 Keep the name short, so it can fit in the drop-down.
 
-### Column: Board name in drop-down
+### Column: "Board name in drop-down"
 
-Exact same name as shown in the `Board` drop-down in _CRT_.\
-The same board name should not be represented more than once.\
+Exact same name as shown in the `Board` drop-down field in _CRT_.\
+The same board name should _not_ be represented more than once per hardware.\
 Keep the name short, so it can fit in the drop-down.
 
-### Column: Excel data file
+### Column: "Excel data file"
 
 Path and filename to the specific hardware/board Excel data file.\
 Use **relative** path from the executable file.
@@ -51,19 +51,19 @@ Use **relative** path from the executable file.
 The Excel data file has quite a few worksheets, and this is the labor intense part, where all the relevant information needs to be.\
 Below is the documentation for each of these worksheets and the columns inside those.
 
-## Worksheet: Board schematics
+## Worksheet: "Board schematics"
 
-### Column: Active
+### Column: "Active"
 
 Defines if the schematic image should be shown in _CRT_.\
 **0** equals it will _not_ be shown.\
 **1** equals it _will_ be shown.
 
-### Column: Schematic name
+### Column: "Schematic name"
 
 Exact same name as shown in the thumbnail label.\
 Keep the name short, so it can fit in the label.\
-A schematic name must be unique.\
+A schematic name must be unique (in the board).\
 Also, the name is referenced in the worksheet `Component highlights`.
 
 ### Column: Schematic image file
@@ -83,155 +83,191 @@ Where relevant then use a semi-transparent gradient for the highlight, to allow 
 `0%` equals fully transparent.\
 `100%` equals solid non-transparent color.
 
-## Worksheet: Components
+## Worksheet: "Components"
 
-### Column: Board label
+### Column: "Board label"
 
 Very short label representing the component name.\
-Ideally it should be 1-5 characters long only.\
+Ideally it should be 2-5 characters long only.\
 A component label must be unique.\
-`Board label` + `Technical name or value` + `Friendly name` is concatenated in the component list.
+Do note that `Board label` + `Technical name or value` + `Friendly name` is concatenated in the component list.
 
-### Column: Technical name or value
+### Column: "Technical name or value"
 
 Typically the vendor concrete name of the component or a concrete value.\
 E.g. simple components like capacitors or resistors typically only have the value.\
-More complex components like IC's typically have their real laser engraved name here.\
-`Board label` + `Technical name or value` + `Friendly name` is concatenated in the component list.
+More complex components like IC's typically have their real printed name here.\
+Do note that `Board label` + `Technical name or value` + `Friendly name` is concatenated in the component list.
 
-### Column: Friendly name
+### Column: "Friendly name"
 
 Typically components have "human readable" or "friendly" names.\
 Could also be that component is most often referred to as this name.\
-Should still be relatively short.\
-`Board label` + `Technical name or value` + `Friendly name` is concatenated in the component list.
+Should still be as short as possible.\
+Do note that `Board label` + `Technical name or value` + `Friendly name` is concatenated in the component list.
 
-### Column: Category
+### Column: "Category"
 
-Component category.\
-Could be `Capacitor`, `Resistor`, `IC`, `Connector`, `Misc` or whatever else suits as a group identified for the component type.
+Could be `Capacitor`, `Resistor`, `IC`, `Connector`, `Misc` or whatever else suits as a group identified for the component.
 
-### Column: Short one-liner description
+### Column: "Short one-liner description"
 
 Will be shown in the component information popup.\
 Is a short contextual and relevant information about the component.\
-One line only!
+Could be technical information.\
+Must be **one line only**!
 
-### Column: Long description
+### Column: "Long description"
 
-This is probably the hardest part of the data, because you need to have not to little and not too much information here.\
+This is probably the hardest part of the data, because you need to have "_not to little_" and "_not too much_" information here.\
 Should have data that is relevant when working with the hardware, but not too much informational data.\
-You can have multi-lines here (`ALT`+`ENTER`).
+You can have multi-lines here (`ALT`+`ENTER` for newline).
 
-## Worksheet: Component highlights
+## Worksheet: "Component highlights"
 
-### Column: Schematic name
+### Column: "Schematic name"
 
 Direct reference from the `Board schematics` worksheet.
 
-### Column: Board label
+### Column: "Board label"
 
-Direct reference from the `Components` worksheet.
+Direct reference from the `Components` worksheet.\
+A board label can be referenced many times per the same schematic name.
 
-### Column: X / Y / Width / Height
+### Columns: X / Y / Width / Height
 
 Location and dimension of rectangle.\
 Should be integer values.
 
 View [Introduction to labelling](https://github.com/HovKlan-DH/Commodore-Repair-Toolbox/wiki/Documentation#introduction-to-labelling) for how to create this data.
 
-## Worksheet: Component images
+## Worksheet: "Component images"
 
-### Column: Board label
+### Column: "Board label"
 
 Direct reference from the `Components` worksheet.\
-As-of now there can only be one image per component.
+A board label can be referenced many times, as it can have multiple files per component.
 
-### Column: Name
+### Column: "Region"
 
-Actually not used for anything, but just to visualize that this is the pinout image.\
-A pinout image should ideally show the legs and what is their input/output.
+This should (for now) be only `PAL` or `NTSC` to determine which region is relevant for this image.\
+E.g. doing oscilloscope measurements would be nice to know if this is done on a `PAL` or `NTSC` system.\
+Also for e.g. the pinout image - does this show a `PAL` or `NTSC` component, as this could differ.\
+If the region is not relevant, then leave it blank.
 
-### Column: File
-Path and filename to the pinout image file.\
+### Column: "Pin"
+
+If the image is for a specific component pin.\
+If the pin is not relevant, then leave it blank.
+
+### Column: "Name"
+
+A pinout image should ideally show the legs and what is their input/output.\
+If an image is for a specific pin, then document its name for easy reference.
+
+### Column: "File"
+
+Path and filename to the image file.\
 The image format should be either `JPG`, `PNG` or `GIF`.\
 Use **relative** path from the executable file.
 
-## Worksheet: Component local files
+## Worksheet: "Component oscilloscope"
+
+### Column: "Board label"
+
+Direct reference from the `Components` worksheet.\
+A board label is most likely referenced many times, as it will have multiple scope readings per component.
+
+### Column: "Region"
+
+This should (for now) be only `PAL` or `NTSC` to determine which region is relevant for this reading.\
+Doing oscilloscope measurements would be nice to know if this is done on a `PAL` or `NTSC` system.
+
+### Column: Blank, showing pin name
+
+Not actively used in application, but acts as an easy reference when viewing the Excel file.
+
+### Column: "Reading"
+
+Documents what is the expected reading on a working system.\
+Defines if the reading is expected to be `Hz`, `LOW`, `HIGH` or `voltage`.
+
+## Worksheet: "Component local files"
 
 Component local files will show in both the `Overview` tab and the component information popup in _CRT_.\
 It is a local file specifically for this component - e.g. a datasheet or technical documentation.
 
-### Column: Board label
+### Column: "Board label"
 
 Direct reference from the `Components` worksheet.\
 You can have multiple local files per component, so the board label is allowed to duplicate.
 
-### Column: Name
+### Column: "Name"
 
 Name for the file that will be shown in _CRT_.
 
-### Column: File
+### Column: "File"
 
 Path and filename to the local file.\
 The local file will be opened in whatever default application you have for the extension.\
 Use **relative** path from the executable file.
 
-## Worksheet: Component links
+## Worksheet: "Component links"
 
 Component URLs will show in both the `Overview` tab and the component information popup in _CRT_.\
 It is a URL specifically for this component - e.g. a technical documentation or troubleshooting references.
 
-### Column: Board label
+### Column: "Board label"
 
 Direct reference from the `Components` worksheet.\
 You can have multiple links per component, so the board label is allowed to duplicate.
 
-### Column: Name
+### Column: "Name"
 
 Name for the link that will be shown in _CRT_.
 
-Components URL
+### Column: "URL"
 
 The URL will be opened in your default browser.
 
-## Worksheet: Board local files
+## Worksheet: "Board local files"
 
 Board local files will show in the `Ressources` tab in _CRT_.\
 It is meant as a general documentation for the board - e.g. generic diagnosing or troubleshooting.
 
-### Column: Category
+### Column: "Category"
 
 What kind of file is this - some examples are `Troubleshooting`, `Technical documentation` or alike.\
 You can have multiple local files per category, so the category name is allowed to duplicate.
 
-### Column: Name
+### Column: "Name"
 
 Name for the file that will be shown in _CRT_.
 
-### Column: File
+### Column: "File"
 
 Path and filename to the local file.\
 The local file will be opened in whatever default application you have for the extension.\
 Use **relative** path from the executable file.
 
-## Worksheet: Board links
+## Worksheet: "Board links"
 
 Board URLs will show in the `Ressources` tab in _CRT_.\
 It is meant as a general documentation for the board - e.g. generic diagnosing or troubleshooting.
 
-### Column: Category
+### Column: "Category"
 
 What kind of URL is this - some examples are `Troubleshooting`, `Technical documentation` or alike.\
 You can have multiple URLs per category, so the category name is allowed to duplicate.
 
-### Column: Name
+### Column: "Name"
 
 Name for the link that will be shown in _CRT_.
 
-### Column: URL
+### Column: "URL"
 
 The URL will be opened in your default browser.
+
 
 # Common shared considerations for Excel data files
 
@@ -242,6 +278,8 @@ There are a few important things to know generally for these Excel files.
   * If you have the answer for this, please let me know
 * No formatting will be carried over from Excel to _CRT_
   * E.g. a bold or colored text will only show the raw text
+* All paths uses `/` instead of `\` (to _potentially_ better support Linux with Mono)
+* Similarly then treat filenames as case-sensitive (to _potentially_ better support Linux with Mono)
 
 
 # Introduction to labelling
@@ -251,10 +289,10 @@ The data editing for the Excel files are pretty easy and is kind of "_just do it
 
 # Software used for labelling
 
-For labelling the components in the schematics  I have discovered the Windows open source application [VGG Image Annotator](https://www.robots.ox.ac.uk/~vgg/software/via/) version **2.0.12** (henceforward named _VIA_). The tool is quite handy and easy to use, once you learn its way of working. It will output a JSON file, which then is [converted into Excel format](https://commodore-repair-toolbox.dk/convert-via-to-excel/) and this data can then be used directly in the level 2 data file for the worksheet `Component highlights`.
+For labelling the components in the schematics  I have discovered the Windows open source application [VGG Image Annotator](https://www.robots.ox.ac.uk/~vgg/software/via/) version **2.0.12** (henceforward named _VIA_). The tool is quite handy and easy to use, once you learn its way of working. It will output a JSON file, which then can be [converted into Excel format](https://commodore-repair-toolbox.dk/convert-via-to-excel/) and this data can then be used directly in the level 2 data file, for the worksheet `Component highlights`.
 
 
-# Prerequisites
+# Prerequisites how to do labelling
 
 * Inside the `Tools` folder the _VIA_ web application is located - open the `via.html` file in your browser.
 * Inside each `Data\{Hardware}\{Board}` folder the JSON source files used for labelling are located.
