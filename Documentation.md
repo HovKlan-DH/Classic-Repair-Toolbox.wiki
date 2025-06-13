@@ -23,12 +23,6 @@ The Excel file has only one worksheet, so it is pretty simple.
 
 These are the columns and how to understand them.
 
-### Column: "Active"
-
-Defines if the hardware/board should be shown in _CRT_.\
-**0** equals it will _not_ be shown.\
-**1** equals it _will_ be shown.
-
 ### Column: "Hardware name in drop-down"
 
 Exact same name as shown in the `Hardware` drop-down field in _CRT_.\
@@ -52,12 +46,6 @@ The Excel data file has quite a few worksheets, and this is the labor intense pa
 Below is the documentation for each of these worksheets and the columns inside those.
 
 ## Worksheet: "Board schematics"
-
-### Column: "Active"
-
-Defines if the schematic image should be shown in _CRT_.\
-**0** equals it will _not_ be shown.\
-**1** equals it _will_ be shown.
 
 ### Column: "Schematic name"
 
