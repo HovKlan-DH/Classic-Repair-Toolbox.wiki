@@ -1,4 +1,4 @@
-Welcome to the _Commodore-Repair-Toolbox_ (_CRT_ henceforward) documentation.
+Welcome to the _Commodore-Repair-Toolbox_ (henceforward named _CRT_) documentation.
 
 
 # Introduction to data files
@@ -17,7 +17,7 @@ _CRT_ has several data files, where it will read its various information from, l
 # Main Excel data file format
 
 The level 1, main, data file is located in the same directory as the executable file and is named `Commodore-Repair-Toolbox.xlsx`.\
-The Excel file has only one worksheet, so it is pretty simple.
+The Excel file has only one worksheet so it is pretty simple.
 
 ## Worksheet: "Hardware & Board"
 
@@ -26,7 +26,7 @@ These are the columns and how to understand them.
 ### Column: "Hardware name in drop-down"
 
 Exact same name as shown in the `Hardware` drop-down field in _CRT_.\
-The same hardware name can be represented on multiple rows, if it has different boards.\
+The exact same hardware name can be represented on multiple rows, if it has different boards.\
 Keep the name short, so it can fit in the drop-down.
 
 ### Column: "Board name in drop-down"
@@ -40,9 +40,10 @@ Keep the name short, so it can fit in the drop-down.
 Path and filename to the specific hardware/board Excel data file.\
 Use **relative** path from the executable file.
 
+
 # Specific hardware/board Excel data file format
 
-The Excel data file has quite a few worksheets, and this is the labor intense part, where all the relevant information needs to be.\
+The level 2 Excel data file has quite a few worksheets, and this is the labor intense part, where all the relevant information needs to be.\
 Below is the documentation for each of these worksheets and the columns inside those.
 
 ## Worksheet: "Board schematics"
@@ -51,7 +52,7 @@ Below is the documentation for each of these worksheets and the columns inside t
 
 Exact same name as shown in the thumbnail label.\
 Keep the name short, so it can fit in the label.\
-A schematic name must be unique (in the board).\
+A schematic name must be unique in the board.\
 Also, the name is referenced in the worksheet `Component highlights`.
 
 ### Column: Schematic image file
@@ -98,18 +99,18 @@ Do note that `Board label` + `Technical name or value` + `Friendly name` is conc
 
 Could be `Capacitor`, `Resistor`, `IC`, `Connector`, `Misc` or whatever else suits as a group identified for the component.
 
+### Column: "Region"
+
+Should be either empty (blank), `PAL` or `NTSC`.\
+Use only a specific region (PAL or NTSC) when this component is specific for this region only.\
+Use empty (blank) when the component is generic, and for one specific region.
+
 ### Column: "Short one-liner description"
 
 Will be shown in the component information popup.\
 Is a short contextual and relevant information about the component.\
 Could be technical information.\
 Must be **one line only**!
-
-### Column: "Long description"
-
-This is probably the hardest part of the data, because you need to have "_not to little_" and "_not too much_" information here.\
-Should have data that is relevant when working with the hardware, but not too much informational data.\
-You can have multi-lines here (`ALT`+`ENTER` for newline).
 
 ## Worksheet: "Component highlights"
 
@@ -138,7 +139,7 @@ A board label can be referenced many times, as it can have multiple files per co
 
 ### Column: "Region"
 
-This should (for now) be only `PAL` or `NTSC` to determine which region is relevant for this image.\
+This should be either empty (blank), `PAL` or `NTSC` to determine which region is relevant for this image.\
 E.g. doing oscilloscope measurements would be nice to know if this is done on a `PAL` or `NTSC` system.\
 Also for e.g. the pinout image - does this show a `PAL` or `NTSC` component, as this could differ.\
 If the region is not relevant, then leave it blank.
@@ -153,32 +154,21 @@ If the pin is not relevant, then leave it blank.
 A pinout image should ideally show the legs and what is their input/output.\
 If an image is for a specific pin, then document its name for easy reference.
 
+### Column: "Expected oscilloscope reading"
+
+What value is expected here when measuring this with an oscilloscope?\
+This can different things like `LOW`, `HIGH`, `Pulsing`, a frequency or voltage.
+
 ### Column: "File"
 
 Path and filename to the image file.\
 The image format should be either `JPG`, `PNG` or `GIF`.\
 Use **relative** path from the executable file.
 
-## Worksheet: "Component oscilloscope"
+### Column: "Note"
 
-### Column: "Board label"
-
-Direct reference from the `Components` worksheet.\
-A board label is most likely referenced many times, as it will have multiple scope readings per component.
-
-### Column: "Region"
-
-This should (for now) be only `PAL` or `NTSC` to determine which region is relevant for this reading.\
-Doing oscilloscope measurements would be nice to know if this is done on a `PAL` or `NTSC` system.
-
-### Column: Blank, showing pin name
-
-Not actively used in application, but acts as an easy reference when viewing the Excel file.
-
-### Column: "Reading"
-
-Documents what is the expected reading on a working system.\
-Defines if the reading is expected to be `Hz`, `LOW`, `HIGH` or `voltage`.
+The note field for the image.\
+Typically (always?) the first image is the `Pinout` image, and this is special as the `Note` field is used for the component text in the "Resources" tab.
 
 ## Worksheet: "Component local files"
 
@@ -255,6 +245,10 @@ Name for the link that will be shown in _CRT_.
 ### Column: "URL"
 
 The URL will be opened in your default browser.
+
+## Worksheet: "Credits"
+
+Will show who has contributed with data to this board.
 
 
 # Common shared considerations for Excel data files
