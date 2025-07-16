@@ -18,7 +18,7 @@ Though there can be many Excel files, it has only two levels:
 
 # Main Excel data file format
 
-The level 1, main, data file is located in the same directory as the executable file and is named `Commodore-Repair-Toolbox.xlsx`.\
+The level 1, main top-level, data file is located in the same directory as the executable file and is named `Commodore-Repair-Toolbox.xlsx`.\
 The Excel file has only one worksheet so it is pretty simple.
 
 ## Worksheet: "Hardware & Board"
