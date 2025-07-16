@@ -284,16 +284,16 @@ For labelling the components in the schematics  I have discovered the Windows op
 
 # Step-by-step guide
 
-1) Find the _VIA_ tool and open the file `via.html` in your browser.
-2) Open one of the JSON files in the `Data\{Hardware}\{Board}` folder.
-3) _VIA_ will now state that "File Not Found":
-  3a) In the left-side file panel, select the filename.
-  3b) Click the right-side link, "browser's file selector" and find the correct image file.
-  3c) It should now load the image and show all the labeling.
-5) Do your changes ...
-6) Save the _VIA_ project file and overwrite the existing JSON file.
-7) Go to [https://commodore-repair-toolbox.dk/convert-via-to-excel/](https://commodore-repair-toolbox.dk/convert-via-to-excel/) to convert the _VIA_ JSON file to Excel.
-8) Upload the JSON file and download the Excel file it will provide.
-9) Copy/paste the data from the downloaded Excel file into the level 2 Excel file, in the worksheet `Component highlights`:
-  9a) Do note that the downloaded Excel does NOT provide the correct value for the "Schematic name" column!
-  9b) You need to use the "Schematic name" from the worksheet "Board schematics" for that.
+* Find the _VIA_ tool and open the file `via.html` in your browser.
+* Open one of the JSON files in the `Data\{Hardware}\{Board}` folder.
+* _VIA_ will now state that "File Not Found":
+  * In the left-side file panel, select the filename.
+  * Click the right-side link, "browser's file selector" and find the correct image file.
+  * It should now load the image and show all the labeling.
+* Do your changes ...
+* Save the _VIA_ project file and overwrite the existing JSON file.
+* Go to [https://commodore-repair-toolbox.dk/convert-via-to-excel/](https://commodore-repair-toolbox.dk/convert-via-to-excel/) to convert the _VIA_ JSON file to Excel.
+* Upload the JSON file and download the Excel file it will provide.
+* Copy/paste the data from the downloaded Excel file into the level 2 Excel file, in the worksheet `Component highlights`:
+  * Do note that the downloaded Excel does NOT provide the correct value for the "Schematic name" column!
+  * You need to use the "Schematic name" from the worksheet "Board schematics" for that.
