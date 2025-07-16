@@ -8,7 +8,7 @@ _CRT_ has several data files, where it will read its various information from, l
 Though there can be many Excel files, it has only two levels:
 
 * Level 1 (one file only)
-  * Main Excel data file with references for specific hardware/board data files
+  * Main top-level Excel data file with references for the specific hardware/board data files
 * Level 2 (multiple files)
   * Hardware/board specific Excel data file having all detailed information about the hardware/board
 
