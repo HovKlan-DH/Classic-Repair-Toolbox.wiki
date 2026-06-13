@@ -15,7 +15,7 @@ Then update to newest BETA version.
 * `sudo apt install libusb-1.0-0-dev`
 * `sudo apt install zlib1g-dev`
 * `vi ~/.profile`
-* Add at bottom:
+* Add at bottom the path for the `minipro` executable:
   * `export PATH="$PATH:/home/user/path-to-minipro-executable"`
 
 ### macOS
@@ -25,7 +25,7 @@ Then update to newest BETA version.
 * `sudo bun install libusb-1.0-0-dev`
 * `sudo bun install zlib1g-dev`
 * `vi ~/.profile`
-* Add at bottom:
+* Add at bottom the path for the `minipro` executable:
   * `export PATH="$PATH:/home/user/path-to-minipro-executable"`
 
 # What to test in CRT?
