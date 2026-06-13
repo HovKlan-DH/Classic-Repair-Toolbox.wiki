@@ -1,6 +1,6 @@
 # Classic Repair Toolbox TODO
 
-* Go to "Configuration" tab and enable these two options:
+* Go to `Configuration` tab and enable these two options:
   * `Allow notification for BETA version`
   * `Download data from BETA source`
 
