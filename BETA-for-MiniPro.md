@@ -46,7 +46,7 @@ Source for MiniPro on Linux and macOS:
   * Check both the two `Quick (25)` and `Standard (512)` for `Test depth`
   * Click the `Run test` button - it should finalize almost instantly
   * Check the `Full (65536)` for `Test depth`
-  * Click the `Run test` button - **how long does this take** (give in up to ~5 minutes to finalize)?
+  * Click the `Run test` button - **how long does this take** (give it up to ~5 minutes to finalize)?
 
 Another **important** "test" is the trust-worthiness when the test is being done with the MiniPro hardware. You can for sure trust the result, if test reports as FAIL... then the IC is for sure broken, but if the test reports as SUCCESS, then you need to pay attention to this fact:
 
