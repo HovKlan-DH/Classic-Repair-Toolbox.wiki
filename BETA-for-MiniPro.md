@@ -51,7 +51,7 @@ Source for MiniPro on Linux and macOS:
 Another **important** "test" is the trust-worthiness when the test is being done with the MiniPro hardware. You can for sure trust the result, if test reports as FAIL... then the IC is for sure broken, but if the test reports as SUCCESS, then you need to pay attention to this fact:
 
 * Truth-table is tested OK - no issues in that, so logically the IC is working
-* Timing is **not** tested, so in some cases it could _potentially_ be problematic or fail in the real physical C64
+* Timing is **not** tested, so in some cases it could _potentially_ be problematic or fail in the real physical C64, if it switches faster than what is being tested in CRT
 
 The reason for this is that the MiniPro hardware (TL866/T48/T56) is simply not fast enough for this timing test! As a best-guess then the IC most likely will work without any issues in the C64 if tested OK in CRT, but the big question here is... **is this "not 100% trusted" fact acceptable by the users???** Or will the test be considered too insecure and by then the MiniPro test in CRT will never be used in practise? 
 
