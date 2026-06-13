@@ -8,7 +8,7 @@ Then update to newest BETA version.
 
 # What to install on your local system?
 
-If you use Windows then the MiniPro application is distributed with the CRT application, and it can be used out-of-the-box, but if use Linux or macOS, then you will need to compile the sources for the MiniPro and make the executable avilable in `PATH`.
+If you use Windows then the MiniPro application is distributed with the CRT application, and it can be used out-of-the-box, but if you use Linux or macOS, then you will need to compile the sources for the MiniPro and make the executable avilable in `PATH`.
 
 ### Linux
 
@@ -45,7 +45,7 @@ If you use Windows then the MiniPro application is distributed with the CRT appl
   * Check the `Full (65536)` for `Test depth`
   * Click the `Run test` button - **how long does this take** (give in up to ~5 minutes to finalize)?
 
-Another test is the trust-worthiness when the test is being done with the MiniPro hardware. You can for sure trust the result, if test reports as FAIL... then the IC is for sure broken, but if the test reports as SUCCESS, then you need to pay attention to this fact:
+Another **important** "test" is the trust-worthiness when the test is being done with the MiniPro hardware. You can for sure trust the result, if test reports as FAIL... then the IC is for sure broken, but if the test reports as SUCCESS, then you need to pay attention to this fact:
 
 * Truth-table is tested OK - no issues in that, so logically the IC is working
 * Timing is **not** tested, so in some cases it could _potentially_ be problematic for the real physical C64
