@@ -10,7 +10,7 @@ Then update to newest BETA version.
 
 If you use Windows then the MiniPro application is distributed with the CRT application, and it can be used out-of-the-box, but if you use Linux or macOS, then you will need to compile the sources for the MiniPro and make the executable avilable in `PATH`.
 
-Source for MiniPro on Liuux and macOS:
+Source for MiniPro on Linux and macOS:
 * https://gitlab.com/DavidGriffith/minipro/-/releases (0.7.4 as-of this writing)
 
 ### Linux
