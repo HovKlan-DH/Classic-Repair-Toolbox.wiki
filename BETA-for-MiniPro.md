@@ -17,6 +17,7 @@ Then update to newest BETA version.
 * `vi ~/.profile`
 * Add at bottom the path for the `minipro` executable:
   * `export PATH="$PATH:/home/user/path-to-minipro-executable"`
+* Check from anywhere in a terminal session, that you can execute the `minipro` application
 
 ### macOS
 
@@ -27,6 +28,7 @@ Then update to newest BETA version.
 * `vi ~/.profile`
 * Add at bottom the path for the `minipro` executable:
   * `export PATH="$PATH:/home/user/path-to-minipro-executable"`
+* Check from anywhere in a terminal session, that you can execute the `minipro` application
 
 # What to test in CRT?
 
