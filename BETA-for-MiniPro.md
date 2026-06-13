@@ -45,3 +45,10 @@ If you use Windows then the MiniPro application is distributed with the CRT appl
   * Check the `Full (65536)` for `Test depth`
   * Click the `Run test` button - **how long does this take** (give in up to ~5 minutes to finalize)?
   
+# Known issues
+
+We have already discovered an issue with the PLA 65K test taking "too long time" to execute - from ~1 minute to ~5 minutes, depending on system. Jonathan will be investigating this.
+
+As such this is not a bug, as the TL866/T48/T56 hardware cannot support it any better (not fast enough), but if you get a green/success test, then the truth-table is tested OK/good, but the **timing has not been tested!** This means that there could potentially be cases where this will actually fail in the physical computer due to these timing requirements. **The big question here is... is this acceptable by the users???** Or is this considered too insecure a result and by then the test in CRT will never be used? As info - if the test fails, then you can be sure the IC is broken (truth-table does not match)!
+
+UI is not final, and we need to figure out exactly how it should be implemented. Maybe the as-is is fine for the first public version, but ideas are welcome.
