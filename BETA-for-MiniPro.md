@@ -1,5 +1,7 @@
 # What to install on your local system?
 
+If you use Windows then the `minipro` executable is distributed with the CRT application, and it can be used out-of-the-box, but if use Linux or macOS, then you will need to compile the sources for the MiniPro and make the executable avilable in `PATH`.
+
 ### Classic Repair Toolbox
 
 * Go to "Configuration" tab and enable these two options:
