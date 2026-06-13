@@ -48,12 +48,16 @@ If you use Windows then the MiniPro application is distributed with the CRT appl
 Another **important** "test" is the trust-worthiness when the test is being done with the MiniPro hardware. You can for sure trust the result, if test reports as FAIL... then the IC is for sure broken, but if the test reports as SUCCESS, then you need to pay attention to this fact:
 
 * Truth-table is tested OK - no issues in that, so logically the IC is working
-* Timing is **not** tested, so in some cases it could _potentially_ be problematic for the real physical C64
+* Timing is **not** tested, so in some cases it could _potentially_ be problematic or fail in the real physical C64
 
-The reason for this is that the MiniPro hardware (TL866/T48/T56) is simply not fast enough for this timing test! As a best-guess then the IC most like will work without any issues in the C64 if tested OK in CRT, but the big question here is... **is this not 100% trusted fact acceptable by the users???** Or will the test be considered too insecure and by then the test in CRT will never be used in practise?
+The reason for this is that the MiniPro hardware (TL866/T48/T56) is simply not fast enough for this timing test! As a best-guess then the IC most likely will work without any issues in the C64 if tested OK in CRT, but the big question here is... **is this "not 100% trusted" fact acceptable by the users???** Or will the test be considered too insecure and by then the MiniPro test in CRT will never be used in practise? 
+
+This last question is key to know, as we do _not_ want to spend many hours in implementing this, and then it is not being used in practise, so please be honest in this review. Personally I am still splitted in what I think, so I would like your opinion for it.
   
 # Known issues
 
-We have already discovered an issue with the PLA 65K test taking "too long time" to execute - from ~1 minute to ~5 minutes, depending on system. Jonathan will be investigating this.
+We have already discovered an issue with the PLA 65K test taking "too long time" to execute - from ~1 minute to ~5 minutes, depending on system. Jonathan will be investigating this, but ideally we should know first IF this should be implemented in a public version (question above).
 
-UI is not final, and we need to figure out exactly how it should be implemented. Maybe the as-is is fine for the first public version, but ideas are welcome.
+There currently is a "Demo mode" checkbox - just ignore that, as this is only needed for Jonathans development :-)
+
+UI is not final and we need to figure out exactly how it should be implemented. Maybe the current as-is is fine for the first public version, but ideas are welcome - does the current UI work well (except that UI stall when testing PLA 65K)?
