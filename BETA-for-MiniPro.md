@@ -3,6 +3,7 @@
 * Go to `Configuration` tab and enable these two options:
   * `Allow notification for BETA version`
   * `Download data from BETA source`
+  * `Enable experimental mode for Minipro`
 
 Then update to newest BETA version.
 
@@ -12,6 +13,10 @@ If you use Windows then the MiniPro application is distributed with the CRT appl
 
 Source for MiniPro on Linux and macOS:
 * https://gitlab.com/DavidGriffith/minipro/-/releases (0.7.4 as-of this writing)
+
+### Windows
+
+Nothing special needed here as Windows binary included.
 
 ### Linux
 
@@ -26,10 +31,9 @@ Source for MiniPro on Linux and macOS:
 
 ### macOS
 
-* `sudo bun install build-essential`
-* `sudo bun install pkg-config`
-* `sudo bun install libusb-1.0-0-dev`
-* `sudo bun install zlib1g-dev`
+* `brew install pkg-config`
+* `brew install libusb`
+* `brew link libusb`
 * `vi ~/.profile`
 * Add at bottom the path for the `minipro` executable:
   * `export PATH="$PATH:/home/user/path-to-minipro-executable"`
