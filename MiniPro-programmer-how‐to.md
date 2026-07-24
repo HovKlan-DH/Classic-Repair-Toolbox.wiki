@@ -1,11 +1,8 @@
-# Classic Repair Toolbox TODO
+This is currently an __experimental__ feature in CRT, evaluating if this brings value and how it can be improved.
 
-* Go to `Configuration` tab and enable these two options:
-  * `Allow notification for BETA version`
-  * `Download data from BETA source`
-  * `Enable experimental mode for Minipro`
-
-Then update to newest BETA version.
+* Go to `Configuration` tab:
+  * Check the `Enable experimental mode for MiniPro prgrammer`
+  * There is no need for you to enable the simulated demo mode, as this is used for CRT development only
 
 # What to install on your local system?
 
@@ -31,6 +28,10 @@ Nothing special needed here as Windows binary included.
 
 ### macOS
 
+* `brew install minipro`
+
+This should install everything automatically, but if you need to build it manually, then you can try these steps, and let me know what to change if it does not work (as a help for others):
+
 * `brew install pkg-config`
 * `brew install libusb`
 * `brew link libusb`
@@ -39,20 +40,24 @@ Nothing special needed here as Windows binary included.
   * `export PATH="$PATH:/home/user/path-to-minipro-executable"`
 * Check from anywhere in a terminal session, that you can execute the `minipro` application
 
-# What to test in CRT?
+# How to test an logic IC in CRT?
 
 * Go to a logic component (e.g. `7406` or `74LS139` or alike) and open the component information popup
-  * Click the `Test this IC` button
+  * Click the `Test this IC with MiniPro programmer` button
   * Click the `Run test` button - it should finalize almost instantly
-  * Do this for a few IC's
+
+# How to test a C64 PLA IC in CRT?
+
 * Go to the PLA component
-  * Click the `Test this IC` button
+  * Click the `Test this IC with MiniPro programmer` button
   * Check both the two `Quick (25)` and `Standard (512)` for `Test depth`
   * Click the `Run test` button - it should finalize almost instantly
-  * Check the `Full (65536)` for `Test depth`
-  * Click the `Run test` button - **how long does this take** (give it up to ~5 minutes to finalize)?
+  * Do **not** run the `Full (65536)` test depth, as this will take too long and fail (will be fixed in future versions)
+  * Click the `Run test` button
 
-Another **important** "test" is the trust-worthiness when the test is being done with the MiniPro hardware. You can for sure trust the result, if test reports as FAIL... then the IC is for sure broken, but if the test reports as SUCCESS, then you need to pay attention to this fact:
+# Important note for test results
+
+You can for sure trust the result, if test reports as FAIL... then the IC is for sure broken, but if the test reports as SUCCESS, then you need to pay attention to this fact:
 
 * Truth-table is tested OK - no issues in that, so logically the IC is working
 * Timing is **not** tested, so in some cases it could _potentially_ be problematic or fail in the real physical C64, if it switches faster than what is being tested in CRT
