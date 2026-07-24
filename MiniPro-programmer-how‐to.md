@@ -1,4 +1,5 @@
 This is currently an __experimental__ feature in CRT, evaluating if this brings value and how it can be improved.
+The feature may or may not be removed in a future version, depending on general user acceptance of its implementation.
 
 * Go to `Configuration` tab:
   * Check the `Enable experimental mode for MiniPro prgrammer`
