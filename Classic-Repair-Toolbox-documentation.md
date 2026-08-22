@@ -1,6 +1,6 @@
 Welcome to the Classic-Repair-Toolbox wiki/documentation.
 
-* [Documentation of data files](Documentation-of-data-files)
+* [Data files](Documentation-of-data-files)
 * [How to add a new board with KiCad data](Add-new-board-with-KiCad-data)
 * [MiniPro programmer](MiniPro-programmer)
 * [Controlling oscilloscope with keyboard](Controlling-oscilloscope-with-keyboard)
