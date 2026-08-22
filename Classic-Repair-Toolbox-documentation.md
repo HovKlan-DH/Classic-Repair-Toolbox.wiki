@@ -8,7 +8,7 @@ Welcome to the Classic-Repair-Toolbox wiki/documentation.
   * [Commandline parameters](Commandline-parameters)
   * [How to contribute with data to CRT GitHub repository?](Contribute-data)
   * [Information automatically collected by CRT](Information-collected)
-  * [Installing in Linux](Installing in Linux)
+  * [Installing in Linux](Installing-in-Linux)
   * [Compiling yourself](Compiling-yourself)
   * [Development tools used](Development-tools-used)
   * [Inspiration for building application](Inspiration-for-building-application)
