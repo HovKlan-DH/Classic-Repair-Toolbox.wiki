@@ -1,20 +1,39 @@
-This is currently an __experimental__ feature in CRT, evaluating if this brings value and how it can be improved.
-The feature may or may not be removed in a future version, depending on general user acceptance of its implementation.
+_CRT_ can test logic ICs and the C64 PLA with a MiniPro programmer (TL866/T48/T56-class), directly
+from the component info popup. The IC must be out of the board and seated in the ZIF socket -
+nothing is tested in-circuit.
 
-* Go to `Configuration` tab:
-  * Check the `Enable experimental mode for MiniPro prgrammer`
-  * There is no need for you to enable the simulated demo mode, as this is used for CRT development only
+## Enable it in CRT
+
+* Go to the "Configuration" tab:
+  * Tick `Enable MiniPro programmer functionality`
+  * There is no need for you to enable the simulated demo mode, as this is used for _CRT_ development
+    only
 
 # What to install on your local system?
 
-If you use Windows then the MiniPro application is distributed with the CRT application, and it can be used out-of-the-box, but if you use Linux or macOS, then you will need to compile the sources for the MiniPro and make the executable avilable in `PATH`.
+If you use Windows, then the MiniPro application is distributed with the _CRT_ application and can be
+used out-of-the-box. If you use Linux or macOS, then you will need to install or compile MiniPro
+yourself and make the executable available to CRT.
+
+For Linux and macOS then it looks for the `minipro` executable in your `PATH`, and additionally in these locations:
+
+* `/usr/local/bin`
+* `/opt/homebrew/bin`
+* `/opt/homebrew/sbin`
+* `/usr/local/sbin`
+* `~/.local/bin`
+
+Note that adding a directory to `PATH` in `~/.profile` is **not** enough on its own: a desktop
+application is not started from a login shell, so it never sees that file. If you build MiniPro
+yourself, then copy or symlink the executable into one of the directories above - that is what CRT
+actually looks at.
 
 Source for MiniPro on Linux and macOS:
 * https://gitlab.com/DavidGriffith/minipro/-/releases (0.7.4 as-of this writing)
 
 ### Windows
 
-Nothing special needed here as Windows binary included.
+Nothing special needed here, as the Windows binary is included.
 
 ### Linux
 
@@ -22,53 +41,56 @@ Nothing special needed here as Windows binary included.
 * `sudo apt install pkg-config`
 * `sudo apt install libusb-1.0-0-dev`
 * `sudo apt install zlib1g-dev`
-* `vi ~/.profile`
-* Add at bottom the path for the `minipro` executable:
-  * `export PATH="$PATH:/home/user/path-to-minipro-executable"`
-* Check from anywhere in a terminal session, that you can execute the `minipro` application
+* Build MiniPro, and then copy the `minipro` executable to `~/.local/bin` (or another of the
+  directories listed above)
+* Check from anywhere in a terminal session that you can execute the `minipro` application
 
 ### macOS
 
 * `brew install minipro`
 
-This should install everything automatically, but if you need to build it manually, then you can try these steps, and let me know what to change if it does not work (as a help for others):
+This installs into a location CRT already looks in, so nothing else is needed. If you need to build
+it manually, then you can try these steps, and let me know what to change if it does not work (as a
+help for others):
 
 * `brew install pkg-config`
 * `brew install libusb`
 * `brew link libusb`
-* `vi ~/.profile`
-* Add at bottom the path for the `minipro` executable:
-  * `export PATH="$PATH:/home/user/path-to-minipro-executable"`
-* Check from anywhere in a terminal session, that you can execute the `minipro` application
+* Build MiniPro, and then copy the `minipro` executable to `/usr/local/bin`
+* Check from anywhere in a terminal session that you can execute the `minipro` application
 
-# How to test an logic IC in CRT?
+# Which ICs can be tested?
 
-* Go to a logic component (e.g. `7406` or `74LS139` or alike) and open the component information popup
-  * Click the `Test this IC with MiniPro programmer` button
-  * Click the `Run test` button - it should finalize almost instantly
+The `Test IC with MiniPro programmer` button only appears for components that are categorized as an
+`IC` and that have a test in CRT's test catalogue - currently 29 of the 74-series logic ICs plus the
+C64 PLA (`906114-01`). The catalogue is part of the online-synchronized data, so new tests can arrive
+without a new version of CRT.
+
+# How to test a logic IC in CRT?
+
+* Insert the IC in the ZIF socket, with pin 1 of the IC aligned with pin 1 of the socket
+* Go to a logic component (e.g. `7406` or `74LS139` or alike) and open the component information
+  popup
+  * Click the `Test IC with MiniPro programmer` button
+  * Click the `Run test` button - it should finish almost instantly
 
 # How to test a C64 PLA IC in CRT?
 
-* Go to the PLA component
-  * Click the `Test this IC with MiniPro programmer` button
-  * Check both the two `Quick (25)` and `Standard (512)` for `Test depth`
-  * Click the `Run test` button - it should finalize almost instantly
-  * Do **not** run the `Full (65536)` test depth, as this will take too long and fail (will be fixed in future versions)
-  * Click the `Run test` button
+* Insert the IC in the ZIF socket, with pin 1 of the IC aligned with pin 1 of the socket
+* Go to the PLA component and open the component information popup
+  * Click the `Test IC with MiniPro programmer` button
+  * Choose either `Quick (25 vectors)` or `Standard (512 vectors)` in the `Test depth` drop-down
+  * Click the `Run test` button - it should finish almost instantly
 
 # Important note for test results
 
-You can for sure trust the result, if test reports as FAIL... then the IC is for sure broken, but if the test reports as SUCCESS, then you need to pay attention to this fact:
+You can for sure trust the result if the test reports a FAIL - then the IC is for sure broken - but
+if the test reports a SUCCESS, then you need to pay attention to this fact:
 
-* Truth-table is tested OK - no issues in that, so logically the IC is working
-* Timing is **not** tested, so in some cases it could _potentially_ be problematic or fail in the real physical C64, if it switches faster than what is being tested in CRT
+* The truth-table is tested OK - no issues in that, so logically the IC is working
+* Timing is **not** tested, so in some cases it could _potentially_ be problematic or fail in the
+  real physical C64, if it switches faster than what is being tested in CRT
 
-The reason for this is that the MiniPro hardware (TL866/T48/T56) is simply not fast enough for this timing test! As a best-guess then the IC most likely will work without any issues in the C64 if tested OK in CRT.
-  
-# Known issues
-
-We have already discovered an issue with the PLA 65K test taking "too long time" to execute - from ~1 minute to ~5 minutes, depending on system. Jonathan will be investigating this, but ideally we should know first IF this should be implemented in a public version (question above).
-
-There currently is a "Demo mode" checkbox - just ignore that, as this is only needed for Jonathans development :-)
-
-UI is not final and we need to figure out exactly how it should be implemented. Maybe the current as-is is fine for the first public version, but ideas are welcome - does the current UI work well (except that UI stall when testing PLA 65K)?
+The reason for this is that the MiniPro hardware (TL866/T48/T56) is simply not fast enough for this
+timing test! As a best guess, the IC will most likely work without any issues in the C64 if it tested
+OK in CRT.
