@@ -1,6 +1,6 @@
-Welcome to the Classic-Repair-Toolbox wiki/documentation.
+Welcome to the **Classic Repair Toolbox** wiki/documentation, where you will find any documentation or information not relevant for the project `README.md` file.
 
-* [Data files](Data-files)
+* [Explanation of data files](Explanation-data-files)
 * [How to add a new board with KiCad data](Add-new-board-with-KiCad-data)
 * [MiniPro programmer](MiniPro-programmer)
 * [Controlling oscilloscope with keyboard](Controlling-oscilloscope-with-keyboard)
