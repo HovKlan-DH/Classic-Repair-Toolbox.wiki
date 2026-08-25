@@ -4,7 +4,7 @@ volts per division and the trigger level. The idea is that your own oscilloscope
 exactly like the one that captured the baseline, so what you see on your screen can be compared
 directly with the image on screen.
 
-This is done automatically as you click through the images, so you do not need to dial in the
+The setup of your oscilloscope is done automatically as you click through the images, so you do not need to dial in the
 settings by hand for every pin you probe.
 
 ## Enabling it
@@ -22,11 +22,11 @@ being sent are also shown on the image itself, as the `T/DIV`, `V/DIV` and `T:` 
 
 The values come from the `Component images` sheet in the board's own Excel data file:
 
-| Column  | Meaning       | Sent using          |
-| ------- | ------------- | ------------------- |
-| `T/DIV` | Time base     | `SetTimeDiv`        |
-| `V/DIV` | Volts/div     | `SetVoltsDiv`       |
-| `T.LVL` | Trigger level | `SetTriggerLevel`   |
+| Column  | Meaning       |
+| ------- | ------------- |
+| `T/DIV` | Time base     |
+| `V/DIV` | Volts/div     |
+| `T.LVL` | Trigger level |
 
 Only the values that are actually filled in are sent - an image with just a `T/DIV` value will only
 have its time base synchronized, and the rest of your oscilloscope settings are left alone. An image
@@ -37,13 +37,6 @@ trigger slope - you have to set those up yourself.
 
 ## How the values are matched
 
-`T/DIV` and `V/DIV` must match one of the values you have listed in the `TIME/DIV` and `VOLTS/DIV`
-columns for your oscilloscope in `Classic-Repair-Toolbox.xlsx`. There is no rounding to the nearest
-value: if the image says `20us` and your list does not contain `20us`, that value is skipped and a
-warning is written to the output on the "Oscilloscope" tab. The other values are still applied.
-
-The trigger level is not matched against a list - any voltage that can be read is sent as it is.
-
 Values are written as a number followed by a unit, using a period as the decimal separator:
 
 * Time: `ns`, `us` (or `µs`), `ms`, `s` - for example `500ns`, `20us`, `1ms`
@@ -51,9 +44,6 @@ Values are written as a number followed by a unit, using a period as the decimal
 
 ## Good to know
 
-* Clicking rapidly through many images will not flood the oscilloscope. Requests are collapsed and
-  only the last one is sent, after the delay set in the `Debounce-Time` column for your oscilloscope
-  (250 ms if you have not set one).
 * Selecting the same image again does not resend anything. The commands are only sent when the
   values, the image or the oscilloscope actually change.
 * Everything that is sent - and everything that could not be mapped - is written to the output on
