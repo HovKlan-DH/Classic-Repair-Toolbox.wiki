@@ -1,4 +1,14 @@
-_CRT_ can control a network connected oscilloscope, if it is supported, with the keyboard/numpad. You can use these keys:
+_CRT_ can control a network connected oscilloscope from the keyboard/numpad, from within the component information window. The controlling is not available on the "Oscilloscope" tab itself.
+
+To enable and use the controls then you must do this:
+
+* Check the `Enable network connected oscilloscope tab` checkbox in "Configuration" tab.
+* Go to "Oscilloscope" tab and fill in details for your oscilloscope
+* When you have connected to your oscilloscope, then click on a component having a oscilloscope baseline (images depicting a working system)
+* Make sure `NUMPAD` is on.
+* Select an image in component
+
+You can use these keys:
 
 <img width="1051" height="358" alt="image" src="https://github.com/user-attachments/assets/8f339e2c-bf05-49bd-ab8d-9cad2a3b018b" />
 
