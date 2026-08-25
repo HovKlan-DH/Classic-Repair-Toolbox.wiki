@@ -4,11 +4,11 @@ _not_ available on the "Oscilloscope" tab itself.
 
 To enable and use the controls, do this:
 
-* Checkmark the `Enable network connected oscilloscope tab` on the "Configuration" tab.
+* Tick `Enable network connected oscilloscope tab` on the "Configuration" tab.
 * Go to the "Oscilloscope" tab, fill in the details for your oscilloscope and connect to it.
 * Click a component that has an oscilloscope baseline (images depicting a working system), and
   select one of its images.
-* In the component information window, checkmark the `Numpad controls oscilloscope`. The checkbox is only
+* In the component information window, tick `Numpad controls oscilloscope`. The checkbox is only
   available while _CRT_ is actually connected to the oscilloscope.
 * Make sure `NumLock` is on.
 
@@ -18,9 +18,11 @@ The keys work while the component information window has focus. You can use thes
 
 A few things worth knowing:
 
-* While the controls are on, the numpad digits no longer selects pins (e.g. typing `1` will not select image for pin 1), but the non-numpad digits `0`-`9` still do that.
-* `Escape` keep its normal meaning, and will close the window.
-* Left/right arrow keys also keep their normal meaning, and will navigate to previous/next image.
+* While the controls are on, the numpad digits no longer select pins (e.g. typing `1` will not
+  select the image for pin 1), but the non-numpad digits `0`-`9` still do that.
+* `Escape` keeps its normal meaning, and will close the window.
+* The left/right arrow keys also keep their normal meaning, and will navigate to the previous/next
+  image.
 * Capturing an image requires that you have selected an oscilloscope image folder on the
   "Oscilloscope" tab first.
 
