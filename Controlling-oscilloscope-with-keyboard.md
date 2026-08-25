@@ -1,5 +1,3 @@
-# Controlling oscilloscope with keyboard/numpad
-
 _CRT_ can control a network connected oscilloscope, if it is supported, with the keyboard/numpad. You can use these keys:
 
 <img width="1051" height="358" alt="image" src="https://github.com/user-attachments/assets/8f339e2c-bf05-49bd-ab8d-9cad2a3b018b" />
