@@ -1,3 +1,5 @@
+Go to [Wiki Home](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki).
+
 _CRT_ can test logic ICs and the C64 PLA with a MiniPro programmer (TL866/T48/T56-class), directly
 from the component info popup. The IC must be out of the board and seated in the ZIF socket -
 nothing is tested in-circuit.
@@ -94,3 +96,5 @@ if the test reports a SUCCESS, then you need to pay attention to this fact:
 The reason for this is that the MiniPro hardware (TL866/T48/T56) is simply not fast enough for this
 timing test! As a best guess, the IC will most likely work without any issues in the C64 if it tested
 OK in CRT.
+
+Go to [Wiki Home](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki).
