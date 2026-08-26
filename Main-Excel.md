@@ -49,7 +49,7 @@ Default port suggested for network connectivity. Can be changed in the "Oscillos
 
 ### Column: Debounce-Time
 
-The _debounce time_ is a pacing value that tells _CRT_ how long to wait before it talks to your oscilloscope between commands. You can try and experiment with having this as low as possible, but this timing is quite depending on the individual oscilloscopes.
+The _debounce time_ is a pacing value that tells _CRT_ how long to wait before it talks to your oscilloscope between commands. Note that this is by far not all commands, but only some (e.g. image handling). It is also used for keyboard debouncing.
 
 ### Column: Identify
 
@@ -135,4 +135,4 @@ A list of all the `V/DIV` being available for the scope.
 E.g. `1V` mean each vertical division is `1V`.
 
 > [!WARNING]
-> If some of the SCPI commands it states `{0}` which you should see as the actual value passed. The value is handled by _CRT_.
+> If some of the SCPI commands (in the Excel file) it states `{0}` which you should see as the actual value passed. The value is handled by _CRT_.
