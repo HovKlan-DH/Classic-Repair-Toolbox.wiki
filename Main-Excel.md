@@ -103,7 +103,7 @@ SCPI command to set the trigger (will be both the trigger mode and the trigger l
 
 ### Column: QueryTimeDiv
 
-SCPI command to query the `T/DIV` (time per division).
+SCPI command to query the `T/DIV` (time per division).\
 E.g. `1uS` mean each horizontal division is `1 micro second`.
 
 ### Column: SetTimeDiv
@@ -112,7 +112,7 @@ SCPI command to set the `T/DIV` (time per division).
 
 ### Column: QueryVoltsDiv
 
-SCPI command to query the `V/DIV` (volts per division).
+SCPI command to query the `V/DIV` (volts per division).\
 E.g. `1V` mean each vertical division is `1V`.
 
 ### Column: SetVoltsDiv
@@ -126,12 +126,12 @@ This is quite different per vendor and even per scope.
 
 ### Column: TIME/DIV
 
-A list of all the `T/DIV` being available for the scope.
+A list of all the `T/DIV` being available for the scope.\
 E.g. `1uS` mean each horizontal division is `1 micro second`.
 
 ### Column: VOLTS/DIV
 
-A list of all the `V/DIV` being available for the scope.
+A list of all the `V/DIV` being available for the scope.\
 E.g. `1V` mean each vertical division is `1V`.
 
 > [!WARNING]
