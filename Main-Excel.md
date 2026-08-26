@@ -1,0 +1,136 @@
+The main Excel file is the one placed in the data root folder, named `Classic-Repair-Toolbox.xlsx` or `Classic-Repair-Toolbox.v2.0.0.xlsx`. This file depicts the different hardware in _CRT_, and it has the configuration for all supported oscilloscopes.
+
+The Excel file, alongside the board Excel files, are versionized meaning the version number represents the file will work from _FROM this version and onwards_.
+
+The Excel file has only two worksheets, so it is pretty simple compared to the board files.
+
+## Worksheet: Hardware & Board
+
+These are the columns and how to understand them:
+
+### Column: Hardware name in drop-down
+
+Exact same name as shown in the `Hardware` drop-down list in _CRT_.\
+The exact same hardware name can be represented on multiple rows, if it has different boards.\
+Keep the name short, so it can fit in the drop-down.
+
+### Column: Board name in drop-down
+
+Exact same name as shown in the `Board` drop-down list in _CRT_.\
+The same board name should _not_ be represented more than once per hardware.\
+Keep the name short, so it can fit in the drop-down.\
+This is typically the model number or for a Commodore system it is the "assy" (yeah, weird naming).
+
+### Column: Excel data file
+
+Path and filename to the specific hardware/board Excel data file.\
+Use **relative** path from the `Data` folder.
+
+### Column: Hardware notes in "Overview" tab
+
+A small note describing characteristics of the hardware - maybe special recognition points.\
+Currently this data is not displayed anywhere, but it should be one day.
+
+## Worksheet: "Oscilloscope"
+
+These are the columns and how to understand them:
+
+### Column: Brand
+
+The brand name of the oscilloscope vendor.
+
+### Column: Series or model
+
+Ideally an entire series/family can be covered, but this could also be individual oscilloscope models.
+
+### Column: Port
+
+Default port suggested for network connectivity. Can be changed in the "Oscilloscope" tab.
+
+### Column: Debounce-Time
+
+The _debounce time_ is a pacing value that tells _CRT_ how long to wait before it talks to your oscilloscope between commands. You can try and experiment with having this as low as possible, but this timing is quite depending on the individual oscilloscopes.
+
+### Column: Identity
+
+SCPI command for identifying the scope. 
+
+For my Rigol scope it will show this:
+> Vendor: RIGOL TECHNOLOGIES
+> Model: DS2202A
+> Serial: *************
+> Firmware: 00.03.06
+
+### Column: DrainErrorQueue
+
+SCPI command for giving the next error in the system error queue.
+
+### Column: Operation-Complete
+
+SCPI command for quering if the scope is ready for the next command.
+
+### Column: Clear-Statistics
+
+SCPI command for clearing statistic values in scope.
+
+### Column: QueryActiveTrigger
+
+SCPI command for knowing which trigger mode is current set in scope.
+I DO NOT THINK THIS IS CORRECT???
+
+### Column: Stop
+
+SCPI command to stop the scope here-and-now (freeze the acquisition).
+
+### Column: Single
+
+SCPI command to stop the scope at the next trigger point.
+
+### Column: Run
+
+SCPI command to resume the acquisition.
+
+### Column: QueryTriggerMode
+
+SCPI command to query the trigger mode - e.g. `Edge` or alike.
+
+### Column: QueryTriggerLevel
+
+SCPI command to query the trigger level (voltage).
+
+### Column: SetTriggerLevel
+
+SCPI command to set the trigger (will be both the trigger mode and the trigger level).
+
+### Column: QueryTimeDiv
+
+SCPI command to query the `T/DIV` (time per division).
+E.g. `1uS` mean each horizontal division is `1 micro second`.
+
+### Column: SetTimeDiv
+
+SCPI command to set the `T/DIV` (time per division).
+
+### Column: QueryVoltsDiv
+
+SCPI command to query the `V/DIV` (volts per division).
+E.g. `1V` mean each vertical division is `1V`.
+
+### Column: SetVoltsDiv
+
+SCPI command to set the `V/DIV` (volts per division).
+
+### Column: DumpImage
+
+SCPI command to dump the current image from scope via network.
+This is quite different per vendor and even per scope.
+
+### Column: TIME/DIV
+
+A list of all the `T/DIV` being available for the scope.
+E.g. `1uS` mean each horizontal division is `1 micro second`.
+
+### Column: VOLTS/DIV
+
+A list of all the `V/DIV` being available for the scope.
+E.g. `1V` mean each vertical division is `1V`.
