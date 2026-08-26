@@ -1,3 +1,5 @@
+Go to [Wiki Home](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki).
+
 _CRT_ has many different data data files, where it will read its various information from, like hardware, board, components, highlights, schematic images and KiCad data etc. The "humanly written" data files are primarily Excel, which is used as the data format, as this is fairly straightforward for the most to work with.
 
 Different files and folders:
@@ -43,3 +45,5 @@ For labelling the components in the schematics  I have discovered the open sourc
 * Copy/paste the data from the downloaded Excel file into the level 2 Excel file, in the worksheet `Component highlights`:
   * Do note that the downloaded Excel does NOT provide the correct value for the "Schematic name" column!
   * You need to use the "Schematic name" from the worksheet "Board schematics" for that.
+
+Go to [Wiki Home](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki).
