@@ -1,10 +1,10 @@
 _CRT_ has many different data data files, where it will read its various information from, like hardware, board, components, highlights, schematic images and KiCad data etc. The "humanly written" data files are primarily Excel, which is used as the data format, as this is fairly straightforward for the most to work with.
 
-[Main Excel](Main-Excel
-[Board Excel](Board-Excel)
-[Board JSON](Board-JSON)
-[KiCad folder](KiCad-folder)
-[Scope baseline folder](Scope-baseline-folder)
+* [Main Excel](Main-Excel
+* [Board Excel](Board-Excel)
+* [Board JSON](Board-JSON)
+* [KiCad folder](KiCad-folder)
+* [Scope baseline folder](Scope-baseline-folder)
 
 
 Though there can be many Excel files, it has only two levels:
