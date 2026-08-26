@@ -1,6 +1,6 @@
 The main Excel file is the one placed in the data root folder, named `Classic-Repair-Toolbox.xlsx` or `Classic-Repair-Toolbox.v2.0.0.xlsx`. This file depicts the different hardware in _CRT_, and it has the configuration for all supported oscilloscopes.
 
-The Excel file, alongside the board Excel files, are versionized meaning the version number represents the file will work from _FROM this version and onwards_.
+The Excel file, alongside the board Excel files, is versionized meaning the version number represents the file will work from _FROM this version and onwards_.
 
 The Excel file has only two worksheets, so it is pretty simple compared to the board files.
 
