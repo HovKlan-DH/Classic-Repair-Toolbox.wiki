@@ -10,37 +10,6 @@ Different files and folders:
 
 
 
-# Main Excel data file format
-
-The level 1, main top-level, data file is located in root folder of the `Data` folder and is named `Commodore-Repair-Toolbox.xlsx`.\
-The Excel file has only two worksheets so it is pretty simple.
-
-## Worksheet: "Hardware & Board"
-
-These are the columns and how to understand them.
-
-### Column: "Hardware name in drop-down"
-
-Exact same name as shown in the `Hardware` drop-down field in _CRT_.\
-The exact same hardware name can be represented on multiple rows, if it has different boards.\
-Keep the name short, so it can fit in the drop-down.
-
-### Column: "Board name in drop-down"
-
-Exact same name as shown in the `Board` drop-down field in _CRT_.\
-The same board name should _not_ be represented more than once per hardware.\
-Keep the name short, so it can fit in the drop-down.
-
-### Column: "Excel data file"
-
-Path and filename to the specific hardware/board Excel data file.\
-Use **relative** path from the `Data` folder.
-
-## Worksheet: "Version match"
-
-Ignore this sheet, but it is used to determine if this Excel data file is compatible with the version from CRT. Sometimes the data format changes due to new or removed columns, and then it will show a warning, if there is a mismatch between the versions... to alert that it is probably a good idea to update the CRT application version and the Excel data files.
-
-
 # Specific hardware/board Excel data file format
 
 The level 2 Excel data file has quite a few worksheets, and this is the labor intense part, where all the relevant information needs to be.\
