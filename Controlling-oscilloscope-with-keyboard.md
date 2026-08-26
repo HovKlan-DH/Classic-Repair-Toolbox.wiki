@@ -1,3 +1,5 @@
+Go to [Wiki Home](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki).
+
 _CRT_ can control a network connected oscilloscope from the keyboard/numpad, from within the
 component information window - the popup that opens when you click a component. The controls are
 _not_ available on the "Oscilloscope" tab itself.
@@ -34,3 +36,5 @@ the main Excel data file `Classic-Repair-Toolbox.xlsx` in the sheet `Oscilloscop
 `TIME/DIV` and `VOLTS/DIV` value lists must be filled in as well as the command columns - the
 stepping keys resolve their target from those lists, and do nothing if the current value is not
 found there.
+
+Go to [Wiki Home](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki).
