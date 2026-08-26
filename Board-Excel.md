@@ -19,6 +19,7 @@ The Excel file has many worksheets, so this will be a long documentation.
     * Columns:
       * [Board label](#column-board-label)
       * [Friendly name](#column-friendly-name)
+      * [Technical name or value](#technical-name-or-value)
       * [Part-number](#column-part-number)
       * [Category](#column-category)
       * [Region](#column-region)
@@ -106,7 +107,7 @@ The exact KiCad display name, which can be found in the logfile, if you have pla
 ### Column: UUID v4
 
 A unique identifier, used when user contributes data via the "Contribute" tab.\
-The UUID can be obtained from https://classic-repair-toolbox.dk/uuid/ and must be unique per board.
+The UUID can be obtained from https://classic-repair-toolbox.dk/uuid/ and must be globally unique.
 
 ## Worksheet: Components
 
@@ -114,7 +115,7 @@ The UUID can be obtained from https://classic-repair-toolbox.dk/uuid/ and must b
 
 Very short label representing the component name.\
 Ideally it should be 2-5 characters long only.\
-A component label must be unique per board.
+A component label can be represented multiple times, depending if it has regional settings applied.
 
 Do note that `Board label` + `Friendly name` + `Technical name or value` is concatenated in the component list, so do consider to make this as short and precise as possible.
 
@@ -125,6 +126,10 @@ Could also be that component is most often referred to as this name.\
 Should still be as short as possible.
 
 Do note that `Board label` + `Friendly name` + `Technical name or value` is concatenated in the component list, so do consider to make this as short and precise as possible.
+
+### Column: Technical name or value
+
+The value of the component or its technical name, depending on its nature.
 
 ### Column: Part-number
 
@@ -151,7 +156,7 @@ Must be **one line only**!
 ### Column: UUID v4
 
 A unique identifier, used when user contributes data via the "Contribute" tab.\
-The UUID can be obtained from https://classic-repair-toolbox.dk/uuid/ and must be unique per board.
+The UUID can be obtained from https://classic-repair-toolbox.dk/uuid/ and must be globally unique.
 
 ## Worksheet: Component images
 
@@ -214,7 +219,7 @@ Typically (always?) the first image is the `Pinout` image, and this is special a
 ### Column: UUID v4
 
 A unique identifier, used when user contributes data via the "Contribute" tab.\
-The UUID can be obtained from https://classic-repair-toolbox.dk/uuid/ and must be unique per board.
+The UUID can be obtained from https://classic-repair-toolbox.dk/uuid/ and must be globally unique.
 
 ## Worksheet: Component local files
 
@@ -239,7 +244,7 @@ Use **relative** path from the `Data` folder.
 ### Column: UUID v4
 
 A unique identifier, used when user contributes data via the "Contribute" tab.\
-The UUID can be obtained from https://classic-repair-toolbox.dk/uuid/ and must be unique per board.
+The UUID can be obtained from https://classic-repair-toolbox.dk/uuid/ and must be globally unique.
 
 ## Worksheet: Component links
 
@@ -262,11 +267,11 @@ The URL will be opened in your default browser.
 ### Column: UUID v4
 
 A unique identifier, used when user contributes data via the "Contribute" tab.\
-The UUID can be obtained from https://classic-repair-toolbox.dk/uuid/ and must be unique per board.
+The UUID can be obtained from https://classic-repair-toolbox.dk/uuid/ and must be globally unique.
 
 ## Worksheet: Board local files
 
-Board local files will show in the `Ressources` tab in _CRT_.\
+Board local files will show in the `Resources` tab in _CRT_.\
 It is meant as a general documentation for the board - e.g. generic diagnosing or troubleshooting.
 
 ### Column: Category
@@ -287,11 +292,11 @@ Use **relative** path from the `Data` folder.
 ### Column: UUID v4
 
 A unique identifier, used when user contributes data via the "Contribute" tab.\
-The UUID can be obtained from https://classic-repair-toolbox.dk/uuid/ and must be unique per board.
+The UUID can be obtained from https://classic-repair-toolbox.dk/uuid/ and must be globally unique.
 
 ## Worksheet: Board links
 
-Board URLs will show in the `Ressources` tab in _CRT_.\
+Board URLs will show in the `Resources` tab in _CRT_.\
 It is meant as a general documentation for the board - e.g. generic diagnosing or troubleshooting.
 
 ### Column: Category
@@ -310,7 +315,7 @@ The URL will be opened in your default browser.
 ### Column: UUID v4
 
 A unique identifier, used when user contributes data via the "Contribute" tab.\
-The UUID can be obtained from https://classic-repair-toolbox.dk/uuid/ and must be unique per board.
+The UUID can be obtained from https://classic-repair-toolbox.dk/uuid/ and must be globally unique.
 
 ## Worksheet: Important signals
 
