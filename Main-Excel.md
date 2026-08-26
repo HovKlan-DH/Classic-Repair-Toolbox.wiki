@@ -165,6 +165,8 @@ E.g. `1uS` mean each horizontal division is `1 micro second`.
 A list of all the `V/DIV` being available for the scope.\
 E.g. `1V` mean each vertical division is `1V`.
 
+### Important notice
+
 > [!WARNING]
 > If some of the SCPI commands (in the Excel file) it states `{0}` which you should see as the actual value passed. The value is handled by _CRT_.
 
