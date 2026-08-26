@@ -1,18 +1,15 @@
 Go to [Wiki Home](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki).\
 Go to [Explanation data files](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki/Explanation-data-files).
 
-# Board JSON
-
 Every board folder in the data tree holds two files that share the same name — one `.xlsx` and one `.json`:
 
 ```
 Assets/Data/Commodore/C64/250407/
 ├── Data C64 250407 v2.0.0.xlsx   <- the board's text data
-├── Data C64 250407 v2.0.0.json   <- the board's coordinates   (this page)
-└── KiCad data/                   <- optional, raw KiCad files
+└── Data C64 250407 v2.0.0.json   <- the board's coordinates   (this page)
 ```
 
-The short version: **the Excel file says _what_ a component is, the JSON file says _where_ it is.**
+The short version: _the Excel file says **what** a component is, the JSON file says **where** it is._
 
 Nothing in the JSON is descriptive. There are no names, no values, no datasheets, no links — it is pure
 geometry: the rectangle that lights up when you select `U17` in the component list, and the alignment
