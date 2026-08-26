@@ -31,7 +31,7 @@ Use **relative** path from the `Data` folder.
 A small note describing characteristics of the hardware - maybe special recognition points.\
 Currently this data is not displayed anywhere, but it should be one day.
 
-## Worksheet: "Oscilloscope"
+## Worksheet: Oscilloscope
 
 These are the columns and how to understand them:
 
