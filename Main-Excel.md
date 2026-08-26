@@ -1,3 +1,6 @@
+Go to [Wiki Home](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki).\
+Go to [Explanation data files](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki/Explanation-data-files).
+
 The main Excel file is the one placed in the data root folder, named `Classic-Repair-Toolbox.xlsx` or `Classic-Repair-Toolbox.v2.0.0.xlsx`. This file depicts the different hardware in _CRT_, and it has the configuration for all supported oscilloscopes.
 
 The Excel file, alongside the board Excel files, is versionized meaning the version number represents the file will work from _FROM this version and onwards_.
@@ -183,3 +186,6 @@ There are a few important things to know generally for these Excel files.
 * All paths uses `/` instead of `\` (to support Linux and macOS).
 * Treat all folders and filenames as case-sensitive (to support Linux and macOS)
 * Check logfile after startup, as it will reveal any errors with the data files.
+
+Go to [Wiki Home](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki).\
+Go to [Explanation data files](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki/Explanation-data-files).
