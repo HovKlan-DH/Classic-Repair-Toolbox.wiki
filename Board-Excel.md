@@ -8,13 +8,37 @@ The Excel file has many worksheets, so this will be a long documentation.
 
 * Worksheets:
   * [Board schematics](#worksheet-board-schematics)
+    * Columns:
+      * [Schematic name](#column-schematic-name)
+      * [Schematic image file](#column-schematic-image-file)
+      * [Highlight colors](#columns-highlight-colors)
+      * [Highlight opacity](#columns-highlight-opacity)
+      * [CAD name](#column-cad-name)
+      * [UUID v4](#column-uuid-v4)
   * [Components](#worksheet-components)
+    * Columns:
+      * [Board label](#column-board-label)
+      * [Friendly name](#column-friendly-name)
+      * [Part-number](#column-part-number)
+      * [Category](#column-category)
+      * [Region](#column-region)
+      * [Short one-liner description](#column-short-one-liner-description)
+      * [UUID v4](#column-uuid-v4-1)
   * [Component images](#worksheet-component-images)
+    * Columns:
+      * []()
+      * []()
+      * []()
   * [Component local files](#worksheet-component-local-files)
+    * Columns:
   * [Component links](#worksheet-component-links)
+    * Columns:
   * [Board local files](#worksheet-board-local-files)
+    * Columns:
   * [Board links](#worksheet-board-links)
+    * Columns:
   * [Important signals](#worksheet-important-signals)
+    * Columns:
   * [Credits](#worksheet-credits)
 * [Common shared considerations for Excel data files](#common-shared-considerations-for-excel-data-files)
 
