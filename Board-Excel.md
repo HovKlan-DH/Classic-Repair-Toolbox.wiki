@@ -26,19 +26,45 @@ The Excel file has many worksheets, so this will be a long documentation.
       * [UUID v4](#column-uuid-v4-1)
   * [Component images](#worksheet-component-images)
     * Columns:
-      * []()
-      * []()
-      * []()
+      * [Board label](#column-board-label-1)
+      * [Region](#column-region-1)
+      * [Pin](#column-pin)
+      * [Name](#column-name)
+      * [Expected oscilloscope reading](#column-expected-oscilloscope-reading)
+      * [T/DIV](#column-tdiv)
+      * [V/DIV](#column-vdiv)
+      * [T/LVL](#column-tlvl)
+      * [File](#column-file)
+      * [Note](#column-note)
+      * [UUID v4](#column-uuid-v4-2)
   * [Component local files](#worksheet-component-local-files)
     * Columns:
+      * [Board label](#column-board-label-2)
+      * [Name](#column-name-1)
+      * [File](#column-file-1)
+      * [UUID v4](#column-uuid-v4-3)
   * [Component links](#worksheet-component-links)
     * Columns:
+      * [Board label](#column-board-label-3)
+      * [Name](#column-name-2)
+      * [URL](#column-url)
+      * [UUID v4](#column-uuid-v4-4)
   * [Board local files](#worksheet-board-local-files)
     * Columns:
+      * [Category](#column-category-1)
+      * [Name](#column-name-3)
+      * [File](#column-file-2)
+      * [UUID v4](#column-uuid-v4-5)
   * [Board links](#worksheet-board-links)
     * Columns:
+      * [Category](#column-category-2)
+      * [Name](#column-name-4)
+      * [URL](#column-url-1)
+      * [UUID v4](#column-uuid-v4-6)
   * [Important signals](#worksheet-important-signals)
     * Columns:
+      * [Display name](#column-display-name)
+      * [KiCad net name](#column-kicad-net-name)
   * [Credits](#worksheet-credits)
 * [Common shared considerations for Excel data files](#common-shared-considerations-for-excel-data-files)
 
@@ -175,13 +201,13 @@ E.g. `1V` mean each vertical division is "1V".
 `T/LVL` is the "trigger level in volts".\
 E.g. `1.5V` mean that the scope will trigger at "1.5V".
 
-### Column: "File"
+### Column: File
 
 Path and filename to the image file.\
 The image format should be either `JPG`, `PNG` or `GIF`.\
 Use **relative** path from the `Data` folder.
 
-### Column: "Note"
+### Column: Note
 
 The note field for the image.\
 Typically (always?) the first image is the `Pinout` image, and this is special as the `Note` field is used for the component text in the "Resources" tab.
