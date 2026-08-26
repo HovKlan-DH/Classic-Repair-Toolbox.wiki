@@ -10,6 +10,30 @@ The Excel file has only two worksheets, so it is pretty simple compared to the b
   * [Column: Excel data file](#column-excel-data-file)
   * [Column: Hardware notes in "Overview" tab](#column-hardware-notes-in-overview-tab)
 * [Worksheet: Oscilloscope](#worksheet-oscilloscope)
+  * [Column: Brand](#column-brand)
+  * [Column: Series or model](#column-series-or-model)
+  * [Column: Port](#column-port)
+  * [Column: Debounce-Time](#column-debounce-time)
+  * [Column: Identify](#column-identify)
+  * [Column: DrainErrorQueue](#column-drainerrorqueue)
+  * [Column: Operation-Complete](#column-operation-complete)
+  * [Column: Clear-Statistics](#column-clear-statistics)
+  * [Column: QueryActiveTrigger](#column-queryactivetrigger)
+  * [Column: Stop](#column-stop)
+  * [Column: Single](#column-single)
+  * [Column: Run](#column-run)
+  * [Column: QueryTriggerMode](#column-querytriggermode)
+  * [Column: QueryTriggerLevel](#column-querytriggerlevel)
+  * [Column: SetTriggerLevel](#column-settriggerlevel)
+  * [Column: QueryTimeDiv](#column-querytimediv)
+  * [Column: SetTimeDiv](#column-settimediv)
+  * [Column: QueryVoltsDiv](#column-queryvoltsdiv)
+  * [Column: SetVoltsDiv](#column-setvoltsdiv)
+  * [Column: DumpImage](#column-dumpimage)
+  * [Column: TIME/DIV](#column-timediv)
+  * [Column: VOLTS/DIV](#column-voltsdiv)
+  * [Important notice]()
+* [Common shared considerations for Excel data files](#common-shared-considerations-for-excel-data-files)
 
 ## Worksheet: Hardware & Board
 
@@ -140,8 +164,6 @@ E.g. `1uS` mean each horizontal division is `1 micro second`.
 
 A list of all the `V/DIV` being available for the scope.\
 E.g. `1V` mean each vertical division is `1V`.
-
-### Important notice
 
 > [!WARNING]
 > If some of the SCPI commands (in the Excel file) it states `{0}` which you should see as the actual value passed. The value is handled by _CRT_.
