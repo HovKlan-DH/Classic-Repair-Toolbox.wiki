@@ -33,7 +33,7 @@ The Excel file has many worksheets, so this will be a long documentation.
       * [Expected oscilloscope reading](#column-expected-oscilloscope-reading)
       * [T/DIV](#column-tdiv)
       * [V/DIV](#column-vdiv)
-      * [T/LVL](#column-tlvl)
+      * [T.LVL](#column-tlvl)
       * [File](#column-file)
       * [Note](#column-note)
       * [UUID v4](#column-uuid-v4-2)
@@ -78,8 +78,7 @@ These are the columns and how to understand them:
 
 Exact same name as shown in the thumbnail label.\
 Keep the name short, so it can fit in the label.\
-A schematic name must be unique in the board.\
-Also, the name is referenced in the worksheet `Component highlights`, so it has dependencies.
+A schematic name must be unique in the board.
 
 ### Column: Schematic image file
 
@@ -117,7 +116,7 @@ Very short label representing the component name.\
 Ideally it should be 2-5 characters long only.\
 A component label must be unique per board.
 
-Do note that `Board label` + `Technical name or value` + `Friendly name` is concatenated in the component list, so do consider to make this as short and precise as possible.
+Do note that `Board label` + `Friendly name` + `Technical name or value` is concatenated in the component list, so do consider to make this as short and precise as possible.
 
 ### Column: Friendly name
 
@@ -125,7 +124,7 @@ Typically components have "human readable" or "friendly" names.\
 Could also be that component is most often referred to as this name.\
 Should still be as short as possible.
 
-Do note that `Board label` + `Technical name or value` + `Friendly name` is concatenated in the component list, so do consider to make this as short and precise as possible.
+Do note that `Board label` + `Friendly name` + `Technical name or value` is concatenated in the component list, so do consider to make this as short and precise as possible.
 
 ### Column: Part-number
 
@@ -196,9 +195,9 @@ E.g. `1uS` mean each horizontal division is "1 micro second".
 `V/DIV` is the "volts per division".\
 E.g. `1V` mean each vertical division is "1V".
 
-### Column: T/LVL
+### Column: T.LVL
 
-`T/LVL` is the "trigger level in volts".\
+`T.LVL` is the "trigger level in volts".\
 E.g. `1.5V` mean that the scope will trigger at "1.5V".
 
 ### Column: File
