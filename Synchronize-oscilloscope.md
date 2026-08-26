@@ -1,3 +1,5 @@
+Go to [Wiki Home](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki).
+
 When you select a baseline image in the component information window, _CRT_ can push the
 oscilloscope settings stored with that image to your connected oscilloscope - the time base, the
 volts per division and the trigger level. The idea is that your own oscilloscope is then set up
@@ -57,3 +59,5 @@ which **SCPI commands** work for your specific oscilloscope model, as this varie
 within the same vendor. I do not know all oscilloscopes, nor do I have access to anything other than
 my own, so you will need to provide this data yourself. You can add and test the required data in
 the main Excel data file `Classic-Repair-Toolbox.xlsx` in the sheet `Oscilloscope`.
+
+Go to [Wiki Home](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki).
