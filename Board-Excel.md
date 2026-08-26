@@ -1,3 +1,6 @@
+Go to [Wiki Home](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki).
+Go to [Explanation data files](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki/Explanation-data-files).
+
 A board Excel file is placed in the folder for the individual board (system). As an example it could `Data C64 250407.xlsx` or `Data C64 250407 v2.0.0.xlsx`. The Excel file, alongside the main Excel file, is versionized meaning the version number represents the file will work from _FROM this version and onwards_.
 
 The board Excel file is by far the most time consuming part, when building a new system from ground, as the data gathering part is hard/slow, if you want a good data quality (and yes, please... we want that).
