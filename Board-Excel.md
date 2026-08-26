@@ -6,6 +6,18 @@ Below is the documentation for each of these worksheets and the columns inside t
 
 The Excel file has many worksheets, so this will be a long documentation.
 
+* Worksheets:
+  * [Board schematics](#worksheet-board-schematics)
+  * [Components](#worksheet-components)
+  * [Component images](#worksheet-component-images)
+  * [Component local files](#worksheet-component-local-files)
+  * [Component links](#worksheet-component-links)
+  * [Board local files](#worksheet-board-local-files)
+  * [Board links](#worksheet-board-links)
+  * [Important signals](#worksheet-important-signals)
+  * [Credits](#worksheet-credits)
+* [Common shared considerations for Excel data files](#common-shared-considerations-for-excel-data-files)
+
 ## Worksheet: Board schematics
 
 Depicts which schematic images are available for the board.
