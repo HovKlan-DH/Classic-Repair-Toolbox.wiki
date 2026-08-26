@@ -56,9 +56,9 @@ The _debounce time_ is a pacing value that tells _CRT_ how long to wait before i
 SCPI command for identifying the scope. 
 
 For my Rigol scope it will show this:
-> Vendor: RIGOL TECHNOLOGIES
-> Model: DS2202A
-> Serial: *************
+> Vendor: RIGOL TECHNOLOGIES\
+> Model: DS2202A\
+> Serial: *************\
 > Firmware: 00.03.06
 
 ### Column: DrainErrorQueue
