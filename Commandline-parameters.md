@@ -1,3 +1,5 @@
+Go to [Wiki Home](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki).
+
 _CRT_ currently supports only a single commandline parameter, where you can specify which data
 folder you want to use. The data folder is where _CRT_ places all the data files it fetches from its
 online source, and as this is a lot of data - close to 1 GB - then in some cases it can be useful to
@@ -31,3 +33,5 @@ A few things worth knowing:
   `%LocalAppData%\Classic-Repair-Toolbox` (`~/.local/share/Classic-Repair-Toolbox`) no matter what
   you set here, and the `Open data/log/settings folder` button on the "Configuration" tab opens
   exactly that folder.
+
+Go to [Wiki Home](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki).
