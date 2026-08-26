@@ -136,3 +136,14 @@ E.g. `1V` mean each vertical division is `1V`.
 
 > [!WARNING]
 > If some of the SCPI commands (in the Excel file) it states `{0}` which you should see as the actual value passed. The value is handled by _CRT_.
+
+# Common shared considerations for Excel data files
+
+There are a few important things to know generally for these Excel files.
+
+* You should not have empty rows in the middle of your data, as this will be considered as _end of data_.
+* If there is a yellowish highlight in the data cell, it means the data needs to be validated or corrected manually.
+* No formatting (colors, bold or italic etc.) will be carried over from Excel to _CRT_ UI.
+* All paths uses `/` instead of `\` (to support Linux and macOS).
+* Treat all folders and filenames as case-sensitive (to support Linux and macOS)
+* Check logfile after startup, as it will reveal any errors with the data files.
