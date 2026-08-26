@@ -51,7 +51,7 @@ Default port suggested for network connectivity. Can be changed in the "Oscillos
 
 The _debounce time_ is a pacing value that tells _CRT_ how long to wait before it talks to your oscilloscope between commands. You can try and experiment with having this as low as possible, but this timing is quite depending on the individual oscilloscopes.
 
-### Column: Identity
+### Column: Identify
 
 SCPI command for identifying the scope. 
 
@@ -67,16 +67,15 @@ SCPI command for giving the next error in the system error queue.
 
 ### Column: Operation-Complete
 
-SCPI command for quering if the scope is ready for the next command.
+SCPI command to query if the scope is ready for the next command.
 
 ### Column: Clear-Statistics
 
-SCPI command for clearing statistic values in scope.
+SCPI command for clearing statistics/status values in scope.
 
 ### Column: QueryActiveTrigger
 
-SCPI command for knowing which trigger mode is current set in scope.
-I DO NOT THINK THIS IS CORRECT???
+SCPI command to query the scope what its trigger/acquisition state is right now. This could be `Running`, `Waiting` or `triggered` etc.
 
 ### Column: Stop
 
@@ -134,3 +133,6 @@ E.g. `1uS` mean each horizontal division is `1 micro second`.
 
 A list of all the `V/DIV` being available for the scope.
 E.g. `1V` mean each vertical division is `1V`.
+
+> [!WARNING]
+> If some of the SCPI commands it states `{0}` which you should see as the actual value passed. The value is handled by _CRT_.
