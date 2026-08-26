@@ -3,6 +3,9 @@ Go to [Wiki Home](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki).
 ## Compiler instructions for different operating systems
 - [Windows](#windows)
 - [Linux](#linux)
+  - [Common for all Linux builds](#common-for-all-linux-builds)
+  - [Fedora](#fedora)
+  - [Gentoo](#gentoo)
 - [macOS](#macos) 
 
 ## Windows
