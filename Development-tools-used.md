@@ -11,5 +11,3 @@ NuGet packages used:
 - [EPPlus](https://epplussoftware.com/)
 - [Newtonsoft.Json](https://www.newtonsoft.com/json)
 - [Velopack](https://github.com/velopack/velopack)
-
-Go to [Wiki Home](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki).
