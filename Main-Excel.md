@@ -4,6 +4,9 @@ The Excel file, alongside the board Excel files, is versionized meaning the vers
 
 The Excel file has only two worksheets, so it is pretty simple compared to the board files.
 
+[Worksheet: Hardware & Board](#worksheet-hardware--board)
+[Worksheet: Oscilloscope](##worksheet-oscilloscope)
+
 ## Worksheet: Hardware & Board
 
 These are the columns and how to understand them:
