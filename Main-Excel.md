@@ -32,7 +32,7 @@ The Excel file has only two worksheets, so it is pretty simple compared to the b
   * [Column: DumpImage](#column-dumpimage)
   * [Column: TIME/DIV](#column-timediv)
   * [Column: VOLTS/DIV](#column-voltsdiv)
-  * [Important notice]()
+  * [Important notice](#important-notice)
 * [Common shared considerations for Excel data files](#common-shared-considerations-for-excel-data-files)
 
 ## Worksheet: Hardware & Board
