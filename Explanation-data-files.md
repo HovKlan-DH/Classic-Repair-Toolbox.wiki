@@ -9,5 +9,3 @@ Different files and folders:
 * [Board JSON](Board-JSON)
 * [KiCad folder](KiCad-folder)
 * [Scope baseline folder](Scope-baseline-folder)
-
-Go to [Wiki Home](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki).
