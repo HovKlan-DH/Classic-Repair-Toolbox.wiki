@@ -82,6 +82,10 @@ If something goes wrong, the message says so and you can simply try again.
 Use **Cancel** to close the editor and throw your edits away. The **▲** and **▼** buttons jump
 to the top and bottom of a long form.
 
+## Worth knowing
+
+Do note that the edits you do will _not_ be used here-and-now in your own setup - it is meant as a suggestion for the developer to consider your data edit, and if this is then approved, then it will be incorporated to the online data source, and then it will be available from there. This is normally a pretty fast process... at least within a week or so 😁
+
 ## That's it
 
 Thank you — every correction makes the data better for the next person repairing the same board.
