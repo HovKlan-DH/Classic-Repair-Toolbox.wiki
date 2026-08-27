@@ -1,9 +1,14 @@
 Go to [Wiki Home](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki).
 
-_CRT_ currently supports only a single commandline parameter, where you can specify which data
-folder you want to use. The data folder is where _CRT_ places all the data files it fetches from its
-online source, and as this is a lot of data - close to 1 GB - then in some cases it can be useful to
-keep it somewhere else, for example on another drive.
+_CRT_ has two  commandline parameters:
+
+* `--data-root`
+* `--simulate-update`
+
+## --data-root
+
+Here you can specify which data folder you want to use. The data folder is where _CRT_ places all the data files it fetches from its
+online source, and as this is a lot of data - close to 1 GB - then in some cases it can be useful to keep it somewhere else, for example on another drive.
 
 If you do not use the parameter, then the data folder is:
 
@@ -33,5 +38,14 @@ A few things worth knowing:
   `%LocalAppData%\Classic-Repair-Toolbox` (`~/.local/share/Classic-Repair-Toolbox`) no matter what
   you set here, and the `Open data/log/settings folder` button on the "Configuration" tab opens
   exactly that folder.
+
+## --simulate-update
+
+Here you can simulate as like a newer version is available online - to view how the UI for that would look like. You give it a version number like this:
+
+- `----simulate-update=2.5.0
+- `----simulate-update=2.5.1-beta.2
+
+The UI will then show how this looks like, and clicking the "Install" button will simulate that, but without doing anything else, rather than go from 0% to 100% (no application restart or alike).
 
 Go to [Wiki Home](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki).
