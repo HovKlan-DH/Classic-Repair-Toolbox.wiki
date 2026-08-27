@@ -5,7 +5,7 @@ Welcome to the **Classic Repair Toolbox** wiki/documentation, where you will fin
 * [MiniPro programmer](MiniPro-programmer)
 * [Commandline parameters](Commandline-parameters)
 * [Installing application in Linux](Installing-application-in-Linux)
-* [Compiling yourself](Compiling-yourself)
+* [Compiling yourself from source](Compiling-yourself-from-source)
 * [Explanation of data files](Explanation-data-files)
 * [How to add a new board with KiCad data](Add-new-board-with-KiCad-data)
 * [Contribute data via CRT](Contribute-data-CRT)
