@@ -5,7 +5,7 @@ from the component info popup. The IC must be out of the board and seated in the
 nothing is tested in-circuit.
 
 > [!NOTE]
-> I want to highlight, to be fair, that this feature is fully implemented and contributed by @theretroloft, as I personally have no experience with how a MiniPro works or what it can be used for. I have merely changed some UI, but @theretroloft has done the huge heavy-lifting and implemented it in _CRT_.
+> I want to highlight, to be fair, that this feature is fully implemented and contributed by **@theretroloft**, as I personally have no experience with how a MiniPro works or what it can be used for. I have merely changed some UI, but @theretroloft has done the huge heavy-lifting and implemented it in _CRT_.
 > Also note that the communication is through the GitLab project, [minipro](https://gitlab.com/DavidGriffith/minipro).
 
 ## Enable it in CRT
