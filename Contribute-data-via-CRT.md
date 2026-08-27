@@ -2,18 +2,18 @@ Go to [Wiki Home](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki).
 
 Spotted a wrong value, a missing part number, or do you have a datasheet, photo or scope
 reading that others would benefit from? You can suggest it directly from the **Contribute**
-tab — no GitHub account, no spreadsheets, no technical knowledge needed.
+tab - no GitHub account, no spreadsheets, no technical knowledge needed.
 
 Your suggestion is **sent to the developer for review**. Nothing on your own machine is
-changed, and nothing goes live until it has been checked. Once it is approved, it reaches
-everyone automatically the next time the app updates its data.
+changed, and nothing goes live until it has been checked. Once it is approved by application developer (maintainer of the online source data), it reaches
+everyone automatically the next time the application updates its data.
 
 ## 1. Pick your board
 
 At the top of the main window, select the **hardware** and the **board revision** you want to
-improve. The Contribute tab always shows the board that is currently selected.
+improve. The "Contribute" tab always shows the board that is currently selected.
 
-## 2. Open the Contribute tab
+## 2. Open the "Contribute" tab
 
 You will see all the components of the board, grouped in columns by category (ICs, capacitors,
 resistors and so on). Hover a label to see its full name.
