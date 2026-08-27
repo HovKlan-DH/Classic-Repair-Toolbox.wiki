@@ -2,8 +2,8 @@ Go to [Wiki Home](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki).
 
 _CRT_ has two  commandline parameters:
 
-* `--data-root`
-* `--simulate-update`
+* --data-root
+* --simulate-update
 
 ## --data-root
 
