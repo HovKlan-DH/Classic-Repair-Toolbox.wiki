@@ -10,25 +10,25 @@ A board without KiCad data is the same job minus steps 5–7. Everything else ap
 
 ## What you are building
 
-A single self-contained folder in the data tree, plus one line registering it:
+A single self-contained folder in the data tree, plus one line registering it in the main Excel data file:
 
 ```
 <data root>/
-├── Classic-Repair-Toolbox.v2.0.0.xlsx                  <- the master workbook (do not edit)
-├── Classic-Repair-Toolbox.v2.0.0_UserContribution.xlsx <- YOU create this (step 4)
-└── Commodore/C64/250407/                               <- your board folder
-    ├── Data C64 250407 v2.0.0.xlsx                     <- board workbook (step 2)
+├── Classic-Repair-Toolbox.v2.0.0.xlsx                  <- the main Excel data file (do not edit this directly)
+├── Classic-Repair-Toolbox.v2.0.0_UserContribution.xlsx <- the new add-on main Excel file that YOU create (step 4)
+└── Commodore/C64/250407/                               <- your board folder containing all your data
+    ├── Data C64 250407 v2.0.0.xlsx                     <- board Excel data (step 2)
     ├── Data C64 250407 v2.0.0.json                     <- highlights + calibration (steps 6-7)
-    ├── Board Layout 250407 NTSC.png                    <- images, one per view
-    ├── C64 250407 PCB Replica.1.1 Top.png
-    ├── C64 250407 PCB Replica.1.1 Bottom.png
-    ├── C64 250407 PCB Replica 1of2.png
-    ├── C64 250407 PCB Replica 2of2.png
-    ├── KiCad data/                                     <- raw KiCad files (step 3)
+    ├── Board Layout 250407 NTSC.png                    <- schematic image (one or several)
+    ├── C64 250407 PCB Replica.1.1 Top.png              <- schematic image (one or several)
+    ├── C64 250407 PCB Replica.1.1 Bottom.png           <- schematic image (one or several)
+    ├── C64 250407 PCB Replica 1of2.png                 <- schematic image (one or several)
+    ├── C64 250407 PCB Replica 2of2.png                 <- schematic image (one or several)
+    ├── KiCad data/                                     <- folder containing raw KiCad files (step 3)
     │   ├── 250407_.kicad_pcb
     │   ├── 250407_.kicad_sch
     │   └── 250407_sheet2.kicad_sch
-    └── Scope baseline/                                 <- optional oscilloscope images
+    └── Scope baseline/                                 <- optional folder for oscilloscope baseline images
 ```
 
 The C64 `250407` board is the reference implementation — when in doubt, copy what it does.
@@ -63,55 +63,12 @@ indicator in the bottom-right corner is telling you.
 Board folders live under the data root as `<Manufacturer>/<Hardware>/<Board>/`. The data root is the
 `Data` folder next to the executable, unless you started the app with `--data-root=<path>`.
 
-The fastest start is to copy an existing board folder that resembles yours and strip it out. Everything
-in the folder is data; nothing about a new board requires a code change.
-
 ---
 
-## Step 2 — Build the board workbook
+## Step 2 — Build the board Excel data file
 
-Copy an existing board `.xlsx` and empty the rows. Keep the sheet names exactly:
-
-| Sheet | Holds | Needed for KiCad? |
-| --- | --- | --- |
-| `Board schematics` | One row per view: name, image file, highlight colours, **CAD name** | **Yes** |
-| `Components` | One row per component: board label, names, part-number, category, region | **Yes** |
-| `Important signals` | Display name → KiCad net name | Optional, KiCad-only |
-| `Component images` | Pinout/scope-baseline images per component pin | No |
-| `Component local files` / `Component links` | Datasheets and links per component | No |
-| `Board local files` / `Board links` | Board-level documents and links | No |
-| `Credits` | Who contributed what | No |
-
-Practical notes:
-
-* **Header rows are found automatically.** The banner lines at the top (`# Hardware:`, `# Board:`,
-  `# Revision date:`) do not disturb anything; the reader scans for the row carrying the expected
-  column headers.
-* `# Revision date: <date>` on the `Board schematics` sheet is what the Contribute tab shows as the
-  board's revision — keep it current.
-* **Every row needs a `UUID v4`.** Duplicates and malformed values are reported in the logfile.
-* A missing sheet is not fatal (it is logged and treated as empty), but keep the full set so the file
-  stays a valid template for the next person.
-
-### The `Board schematics` sheet is the important one
-
-This is where images, colours and KiCad views are tied together. The real 250407 rows:
-
-| Schematic name | Schematic image file | Opposite trace highlight color | CAD name |
-| --- | --- | --- | --- |
-| `Board layout` | `Commodore/C64/250407/Board Layout 250407 NTSC.png` | | *(blank — not KiCad-backed)* |
-| `Top (replica)` | `Commodore/C64/250407/C64 250407 PCB Replica.1.1 Top.png` | `DodgerBlue` | `250407_ - PCB Top` |
-| `Bottom (replica)` | `Commodore/C64/250407/C64 250407 PCB Replica.1.1 Bottom.png` | `DodgerBlue` | `250407_ - PCB Bottom` |
-| `Schematics #1 of 2` | `Commodore/C64/250407/C64 250407 PCB Replica 1of2.png` | `DodgerBlue` | `250407_` |
-| `Schematics #2 of 2` | `Commodore/C64/250407/C64 250407 PCB Replica 2of2.png` | `DodgerBlue` | `250407_sheet2` |
-
-* **`Schematic image file` is relative to the data root**, with forward slashes — not relative to the
-  board folder.
-* **`CAD name` is the whole KiCad wiring.** Blank means "this view has no KiCad overlay", which is the
-  right answer for a photo or a scanned original schematic. Step 5 explains where the exact value
-  comes from.
-* `Opposite trace highlight color` is the colour used for copper on the *other* side of the board
-  (default `DodgerBlue`); only meaningful on KiCad-backed PCB views.
+Copy an existing board `.xlsx` and empty the rows (maybe keep some for examples).\
+Keep the sheet names exactly, but reference the documentation for the many sheets and columns, [Explanation of data files](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki/Explanation-of-data-files) and [Board Excel](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki/Board-Excel)
 
 ---
 
@@ -120,15 +77,10 @@ This is where images, colours and KiCad views are tied together. The real 250407
 Create a folder named exactly **`KiCad data`** directly inside the board folder. The app discovers its
 contents automatically — there is nothing to register.
 
-* **Top level only.** Files in sub-folders are not picked up.
-* **Read extensions:** `.kicad_pcb`, `.kicad_sch`, `.kicad_pro`. A `.kicad_pro` additionally pulls in the
-  `.kicad_pcb` and `.kicad_sch` sitting beside it with the same base name. Everything else in the folder
-  is ignored by the loader.
-* **Hierarchical designs:** put the child `.kicad_sch` files in the same folder. Root sheets are worked
-  out automatically and every sheet is loaded exactly once, through its parent — which also means each
-  sheet gets the name its parent gives it (see step 5).
-* **Do not include a `KiCad-traces.json`.** Some existing boards still carry one from an older
-  conversion pipeline; the app no longer reads it, and it is tens of megabytes.
+* **Top level files only.** Files in sub-folders are not picked up.
+* **Copy all KiCad files with extensions:** `*.kicad_*`.
+* **Do not include the file `KiCad-traces.json`.** Some older existing boards still uses this from an older
+  conversion pipeline; the application no longer reads it.
 * **Ship only what is needed.** Every file in this folder is synced to every user of the app. Footprint
   libraries, 3D models, gerbers and backups do not belong here.
 
@@ -136,39 +88,33 @@ contents automatically — there is nothing to register.
 
 ## Step 4 — Register the board so the app can see it
 
-Boards appear in the dropdowns because they are listed in the master workbook — which you do not edit.
-Instead, the app merges in a **personal contribution workbook** that you create in the data root:
+Boards appear in the dropdowns because they are listed in the main Excel data file - which you do not edit, as it will be overwritten at the next data synchronization!\
+Instead, the application merges in the **personal contribution Excel data file** that you create in the data root:
 
 ```
 Classic-Repair-Toolbox.v<version>_UserContribution.xlsx
 ```
 
-Same name as the master workbook that the app resolved, with `_UserContribution` before the extension
-(e.g. `Classic-Repair-Toolbox.v2.0.0_UserContribution.xlsx`). Give it a `Hardware & Board` sheet with
-the same columns as the master:
+Same name as the main Excel data file that the application resolved, with `_UserContribution` before the extension
+(e.g. `Classic-Repair-Toolbox.v2.0.0_UserContribution.xlsx`).
 
-| Column | Example |
-| --- | --- |
-| `Hardware name in drop-down` | `Commodore 64` |
-| `Board name in drop-down` | `250407` |
-| `Excel data file` | `Commodore/C64/250407/Data C64 250407 v2.0.0.xlsx` |
-| `Hardware notes in "Overview" tab` | free text |
+The content of the user contribution file must be same format as the main Excel data file, but of course only with your data in it (one new board). View the format here, [Explanation of data files](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki/Explanation-of-data-files) and [Main Excel](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki/Main-Excel).
 
 Its entries are merged into the hardware/board dropdowns at startup (an entry that duplicates one from
-the master workbook is skipped, with a warning in the log).
+the main Excel data file is skipped, with a warning in the log).
 
 > [!TIP]
 > This file does more than list your board. Everything it references — the board workbook, its JSON
 > sidecar, every file the workbook points at, and the whole `KiCad data/` folder — becomes
-> **protected**: the online sync will not overwrite it and the orphan cleanup will not delete it. This
-> is how you work on a board for weeks without the server's copy stepping on your edits. The sync
+> **protected**: the online sync will _not_ overwrite it and the orphan cleanup will not delete it. This
+> is how you work on a board for weeks without the online sync ruining your edits. The sync
 > banner tells you how many files are being protected.
 
 ---
 
 ## Step 5 — Find the real CAD names, then fill in the column
 
-The `CAD name` value must match a KiCad *view* the app built from your files. Views are generated like
+The `CAD name` value must match a KiCad *view* the application built from your files. Views are generated like
 this:
 
 | View | Display name |
@@ -180,7 +126,7 @@ this:
 So `250407_.kicad_pcb` yields `250407_ - PCB Top` and `250407_ - PCB Bottom`, while `250407_sheet2.kicad_sch`
 yields `250407_sheet2`.
 
-**Do not guess them — read them from the logfile.** Start the app, select your board, and look for:
+**Do not guess them — read them from the logfile.** Start the application, select your board, and look for:
 
 ```
 KiCad information for [Commodore 64] [250407]:
@@ -265,22 +211,10 @@ net without hunting for a component:
 
 ---
 
-## Step 9 — Verify before you submit
+## Step 9 — Verify your edits
 
-With the board selected:
-
-* [ ] The thumbnails show every view, and each image loads (a missing image is logged).
-* [ ] Selecting a component highlights it on every view where you drew a rectangle.
-* [ ] Hovering or selecting a component on a KiCad-backed view lights up its copper.
-* [ ] The KiCad-only setting rows have appeared: **Show traces from opposite side**, **Show traces and
-      pads**, **Show zones**, **Mark first pin on component**. If they are missing, the view is not
-      resolving to a KiCad view — go back to step 5.
-* [ ] Traces sit *on* the copper in the image, not beside it (step 6).
-* [ ] The **Important signals** panel lists what you expect.
-* [ ] The logfile has no `orphan`, `not found`, `did not match` or `missing` warnings for your board.
-
-The logfile is the review tool for this whole job — the app is deliberately forgiving at runtime, so
-most mistakes are a warning rather than a visible failure.
+The logfile is the review tool for this whole job — the application is deliberately forgiving at runtime, so
+most mistakes are a warning in the logfile rather than a visible failure. Make sure there are no warnings visible in the logfile for the board you launch with.
 
 ---
 
@@ -300,17 +234,12 @@ most mistakes are a warning rather than a visible failure.
 
 ---
 
-## Submitting
+## Submitting your data
 
-The Contribute tab handles *component-level* suggestions only. A whole new board goes to the developer
-directly — [Retro Hardware Discord](https://discord.gg/kVTtdvZtzE), a
-[GitHub issue](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/issues), or the Feedback tab.
+When you select a whole new board/system, then you should follow [Contribute data GitHub](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki/Contribute-data-GitHub) as this is a major new thing.
 
-Send the **entire board folder** (workbook, JSON sidecar, images, `KiCad data/`) plus the hardware/board
-line from your contribution workbook. Fill in the `Credits` sheet — images, schematics and KiCad
-projects usually have an author who deserves the mention, and the project tracks that deliberately.
+## Connection with application developer
 
-Announce what you are working on before you start something large, so two people do not redraw the same
-board.
+There can be many causes why data misbehaves, so if e.g. you have some KiCad data not showing as expected or you do not understand something (probably due to none or wrong documentation), then please do not hesitate to connect with the developer. [View GitHub page for contact](https://github.com/HovKlan-DH/Classic-Repair-Toolbox#contact-developer).
 
 Go to [Wiki Home](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki).
