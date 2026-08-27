@@ -16,5 +16,3 @@ When you have a major new contribution, e.g. a complete new board, then you shou
 - Wait for review
 
 There are of course more details to this, but please let me know if this does _not_ work for you.
-
-Go to [Wiki Home](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki).
