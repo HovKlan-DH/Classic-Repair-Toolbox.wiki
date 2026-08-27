@@ -238,6 +238,8 @@ most mistakes are a warning in the logfile rather than a visible failure. Make s
 
 When you select a whole new board/system, then you should follow [Contribute data GitHub](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki/Contribute-data-GitHub) as this is a major new thing.
 
+**Make sure you submit data in a good quality!** No one wants to see a rough and fast implementation, as this only gives frustration when missing something or something is plain wrong. This is a fine balance though, because "quality data" is a never ending story and it can always improve, but at least do your best to satisfy the many users that will benefit from your data 🙏
+
 ## Connection with application developer
 
 There can be many causes why data misbehaves, so if e.g. you have some KiCad data not showing as expected or you do not understand something (probably due to none or wrong documentation), then please do not hesitate to connect with the developer. [View GitHub page for contact](https://github.com/HovKlan-DH/Classic-Repair-Toolbox#contact-developer).
