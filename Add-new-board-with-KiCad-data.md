@@ -6,9 +6,6 @@ hovered, and pin 1 can be marked.
 
 A board without KiCad data is the same job minus steps 5–7. Everything else applies either way.
 
-Read [Board JSON](Board-JSON) first if you have not — the highlight rectangles live there, and this page
-assumes you know what that file is.
-
 ---
 
 ## What you are building
