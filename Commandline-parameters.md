@@ -43,8 +43,8 @@ A few things worth knowing:
 
 Here you can simulate as like a newer version is available online - to view how the UI for that would look like. You give it a version number like this:
 
-- `----simulate-update=2.5.0
-- `----simulate-update=2.5.1-beta.2
+- `----simulate-update=2.5.0`
+- `----simulate-update=2.5.1-beta.2`
 
 The UI will then show how this looks like, and clicking the "Install" button will simulate that, but without doing anything else, rather than go from 0% to 100% (no application restart or alike).
 
