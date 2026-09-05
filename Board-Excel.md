@@ -1,5 +1,5 @@
 Go to [Wiki Home](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki).\
-Go to [Explanation data files](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki/Explanation-data-files).
+Go to [Explanation data files](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki/Explanation-of-data-files).
 
 A board Excel file is placed in the folder for the individual board (system). As an example it could `Data C64 250407.xlsx` or `Data C64 250407 v2.0.0.xlsx`. The Excel file, alongside the main Excel file, is versionized meaning the version number represents the file will work from _FROM this version and onwards_.
 
@@ -22,7 +22,7 @@ The Excel file has many worksheets, so this will be a long documentation.
     * Columns:
       * [Board label](#column-board-label)
       * [Friendly name](#column-friendly-name)
-      * [Technical name or value](#technical-name-or-value)
+      * [Technical name or value](#column-technical-name-or-value)
       * [Part-number](#column-part-number)
       * [Category](#column-category)
       * [Region](#column-region)
@@ -352,4 +352,4 @@ There are a few important things to know generally for these Excel files.
 * Check logfile after startup, as it will reveal any errors with the data files.
 
 Go to [Wiki Home](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki).\
-Go to [Explanation data files](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki/Explanation-data-files).
+Go to [Explanation data files](https://github.com/HovKlan-DH/Classic-Repair-Toolbox/wiki/Explanation-of-data-files).
