@@ -18,15 +18,15 @@ New here? Start with [Getting started](Getting-started).
 
 ## The tabs, one by one
 
-* [Schematics](The-Schematics-tab) — the board, its components and its traces
-* [Overview](The-Overview-tab) — every component as a list, and a printable bill of materials
-* [Resources](The-Resources-tab) — datasheets, manuals and links for this board
-* [Workbooks](Workbooks) — record a repair from start to invoice
-* [Oscilloscope](The-Oscilloscope-tab) — connect to a network-capable scope
-* [Contribute](The-Contribute-tab) — fix or add board data from inside the app
-* [Configuration](The-Configuration-tab) — every setting, and where your files are
-* [Feedback](The-Feedback-tab) — send an issue or a question to the developer
-* [About](The-About-tab) — versions, links and who contributed this board's data
+* [Schematics](Schematics-tab) — the board, its components and its traces
+* [Overview](Overview-tab) — every component as a list, and a printable bill of materials
+* [Resources](Resources-tab) — datasheets, manuals and links for this board
+* [Workbooks](Workbooks-tab) — record a repair from start to invoice
+* [Oscilloscope](Oscilloscope-tab) — connect to a network-capable scope
+* [Contribute](Contribute-tab) — fix or add board data from inside the app
+* [Configuration](Configuration-tab) — every setting, and where your files are
+* [Feedback](Feedback-tab) — send an issue or a question to the developer
+* [About](About-tab) — versions, links and who contributed this board's data
 
 ## Contributing data
 
