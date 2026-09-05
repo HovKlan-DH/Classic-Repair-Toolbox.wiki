@@ -2,7 +2,7 @@
 
 [Getting started](Getting-started)
 
-[Workbooks](Workbooks)
+[Workbooks](Workbooks-tab)
 - [Getting started](Workbooks-Getting-started)
 - [Daily use](Workbooks-Daily-use)
 - [The Workbooks tab](Workbooks-The-Workbooks-tab)
