@@ -24,10 +24,18 @@ window. On, every component opens its own, so you can put two chips side by side
 
 **Check for new or updated data at application launch** — CRT downloads new and corrected board data
 from the project's server. Leave it on; there are frequent updates. Turning it off also skips the
-board-data and image sync entirely.
+board-data and image sync entirely, and greys out the two settings below, which have nothing to act
+on without it.
+
+**Download data from BETA source** — fetches board data from the project's test server instead of
+the live one. This is for coordinated testing of data that is not ready yet, and it can leave you
+with board data that is incomplete or wrong; only use it in agreement with the developer, or at your
+own risk. Ticking it refreshes your data from the BETA source straight away; unticking it takes
+effect at the next application launch. Greyed out unless launch-time data checking is on.
 
 **Delete orphan and non-used files** — removes files in your data folder that no board refers to any
-more. Housekeeping for a data folder that has been through many updates.
+more. Housekeeping for a data folder that has been through many updates. Greyed out unless
+launch-time data checking is on, since the cleanup runs as part of that check.
 
 ## Updates
 
