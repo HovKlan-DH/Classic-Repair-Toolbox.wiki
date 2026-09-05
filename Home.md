@@ -1,5 +1,6 @@
 Welcome to the **Classic Repair Toolbox** wiki/documentation, where you will find any documentation or information not relevant for the project `README.md` file.
 
+* [Workbooks](Workbooks)
 * [Controlling oscilloscope with keyboard](Controlling-oscilloscope-with-keyboard)
 * [Synchronize oscilloscope](Synchronize-oscilloscope)
 * [MiniPro programmer](MiniPro-programmer)
