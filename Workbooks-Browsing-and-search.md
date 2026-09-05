@@ -1,4 +1,4 @@
-[Wiki Home](Home) · [Workbooks tab](Workbooks-tab)
+[Wiki Home](Home) · [Workbooks](Workbooks-tab)
 
 Where you browse your repair jobs.
 
