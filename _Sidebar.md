@@ -3,10 +3,10 @@
 [Getting started](Getting-started)
 
 [Workbooks](Workbooks)
-· [Getting started](Workbooks-Getting-started)
-· [Daily use](Workbooks-Daily-use)
-· [The Workbooks tab](Workbooks-The-Workbooks-tab)
-· [Export and data](Workbooks-Export-and-data)
+- [Getting started](Workbooks-Getting-started)
+- [Daily use](Workbooks-Daily-use)
+- [The Workbooks tab](Workbooks-The-Workbooks-tab)
+- [Export and data](Workbooks-Export-and-data)
 
 [Synchronize oscilloscope](Synchronize-oscilloscope)
 [Oscilloscope from keyboard](Controlling-oscilloscope-with-keyboard)
