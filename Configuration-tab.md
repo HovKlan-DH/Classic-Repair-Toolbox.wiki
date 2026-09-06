@@ -79,8 +79,19 @@ already recorded rather than recalculating them.
 
 ## Your files
 
-**Open data/workbooks/log/settings folder** opens the folder holding your settings file, the log and
-your workbooks.
+Three buttons, one per folder:
+
+**Open data folder** - the hardware reference data CRT downloads: schematics, component images and
+the board files behind them.
+
+**Open workbooks folder** - your own workbooks, with the worklogs, photos and attached files in
+them. One folder per workbook.
+
+**Open logs and settings folder** - the log file, the crash log and your settings file. These are
+the files to attach when reporting a problem.
+
+Each button opens the folder CRT is **actually** using, so if you have moved the data or workbooks
+folder with a command-line parameter, the button follows it there.
 
 The log is the first place to look when something did not work — it names every problem CRT found
 in the data at startup.
