@@ -66,6 +66,17 @@ tabs.
 **Scope in Workbooks tab** — whether the tab lists workbooks for the selected board only (the
 default), or every workbook on every board.
 
+**Currency used for worklog costs** — pick the country you work in, and its currency is shown
+beside every cost in a workbook: on the entry cards, in the summary strip, in the worklog editor,
+and in exported PDF and ZIP documents. The field you type a cost into names it too, so
+"Cost (DKK)" says what the number will be recorded as.
+
+The list shows the country with its currency code, e.g. `Denmark (DKK)`, and defaults to
+`United States (USD)`. Several countries share a currency — the euro countries all store `EUR` —
+so reopening this tab may show a different country with the same code. Nothing is converted: the
+setting only changes how your own figures are labelled, and changing it relabels costs you have
+already recorded rather than recalculating them.
+
 ## Your files
 
 **Open data/workbooks/log/settings folder** opens the folder holding your settings file, the log and
