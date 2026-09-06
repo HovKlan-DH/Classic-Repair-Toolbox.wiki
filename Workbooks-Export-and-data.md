@@ -52,7 +52,7 @@ Everything is on your own machine, in a `Workbooks` folder next to your settings
 * Windows: `%LocalAppData%\Classic-Repair-Toolbox\Workbooks`
 * Linux and macOS: `~/.local/share/Classic-Repair-Toolbox/Workbooks`
 
-The "Configuration" tab has a button `Open data/workbooks/log/settings folder` that takes you there.
+The "Configuration" tab has a button `Open workbooks folder` that takes you straight there.
 
 One folder per workbook, holding everything belonging to it:
 
