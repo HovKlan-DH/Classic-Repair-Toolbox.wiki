@@ -82,9 +82,36 @@ The search box filters everything - the workbook list, the board pane and the wo
 | You type | It finds |
 | --- | --- |
 | `cpu` | Anything containing "cpu" |
-| `cpu socket` | Records containing **both** words |
-| `"cracked socket"` | That exact run of text |
-| `-psu` | Excludes anything containing "psu" |
+| `cpu socket` | Records containing **both** words, anywhere and in any order |
+| `"cracked socket"` | Those two words as one run, in that order |
+| `-psu` | Everything **except** records containing "psu" |
+| `socket -psu` | Records with "socket" but **without** "psu" |
+| `-"ruled out"` | Everything except records containing that exact run |
+
+A space means **and**, not or - every word you type has to be found somewhere in the record before
+it is shown, so each word you add narrows the result further. Quotes are what let a term contain a
+space: `"cracked socket"` is one term and only matches those words together, where `cracked socket`
+is two terms that can match anywhere in the record, in either order. A minus in front of a term
+removes anything containing it, and works on a quoted run too.
+
+**Matching is on any part of a word, and case does not matter.** `cap` finds "capacitor" and
+"Capacitor"; `410` finds "250410". This is why searching for a couple of letters can bring back
+more than you expect - add another word to narrow it rather than reaching for the exact spelling.
+
+Some worked examples, on a board you have repaired several times:
+
+| You type | Why you would |
+| --- | --- |
+| `u8` | Every repair with U8 among its components in scope |
+| `u8 replaced` | Only the ones where you wrote that you replaced it |
+| `"cold solder"` | The phrase, not every record containing "cold" and "solder" apart |
+| `ram -ruled` | RAM faults, minus the ones you ruled out |
+| `1541 belt` | Narrowing to one repair when you remember only two details |
+
+Searching for a component works because the components you tick in a worklog are part of its text -
+so `u8` finds the repairs that had U8 in scope, even if you never typed "U8" in the description.
+Remember the substring rule though: `u8` also matches U80 and U81, so add a second word when a
+board has components numbered that way.
 
 It searches everything you have typed: titles, descriptions, comments, work done, component names, link and file names.
 
