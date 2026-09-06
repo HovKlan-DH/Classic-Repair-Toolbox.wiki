@@ -66,7 +66,7 @@ tabs.
 **Scope in Workbooks tab** — whether the tab lists workbooks for the selected board only (the
 default), or every workbook on every board.
 
-**Currency used for worklog costs** — pick the country you work in, and its currency is shown
+**Currency used for worklog costs** — pick the country you live in, and its currency is shown
 beside every cost in a workbook: on the entry cards, in the summary strip, in the worklog editor,
 and in exported PDF and ZIP documents. The field you type a cost into names it too, so
 "Cost (DKK)" says what the number will be recorded as.
