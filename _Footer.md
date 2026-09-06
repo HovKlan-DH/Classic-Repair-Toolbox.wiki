@@ -1,1 +1,1 @@
-Go to [Wiki Home](Home)
+Go to [Wiki Home](Home) or go to [Project Home](https://github.com/HovKlan-DH/Classic-Repair-Toolbox)
