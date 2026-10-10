@@ -1,65 +1,79 @@
-[Wiki Home](Home) · [Workbooks](Workbooks-tab)
+[Wiki Home](Home)
 
-Turn it on, and record your first repair.
-
----
-
-From nothing to a recorded repair.
-
-## 1. Turn it on
-
-"Configuration" tab → tick **Enable Workbooks tab**.
-
-You now have a "Workbooks" tab, and a bar above the tabs.
-
-Under the checkbox you can also choose whether the Workbooks tab shows all workbooks, or only those for the selected board. Start with the default (selected board only).
-
-## 2. Select the board
-
-Pick hardware and board in the drop-downs, as you normally would.
-
-The workbook belongs to whichever board is selected when you create it, and it cannot be moved later - so get this right first.
-
-## 3. Create the workbook
-
-Click **Create new workbook** in the bar.
-
-* **Description** - required. The repair, in one line: `Dead C64, no video - top attic find`
-* **Note** - optional. Anything else: how the fault showed itself, where the board came from, etc.
-
-Click **Create workbook** (or Ctrl+Enter).
-
-One workbook per repair - not per fault. Three faults on the same board is one workbook with three worklogs.
-
-## 4. Record a worklog
-
-1. Go to the "Schematics" tab and open the schematic you want.
-2. Click **Add worklog** in the bar.
-3. Drag a rectangle on the schematic around the area - a chip, a section, a connector.
-4. The editor opens. Type a **Title** - Save stays greyed out until you do.
-5. Click **Add worklog**.
-
-The components your rectangle touched are already ticked under "Mark components in scope". Untick any that got caught by accident.
-
-Cancel instead, and nothing at all is written.
-
-## 5. Work through it
-
-Click the `#1` marker on the board to reopen the worklog, and add as you go:
-
-* **Work done** - a note with time and cost, which is totalled for you (time is typed as decimal hours and shown back everywhere as hours and minutes)
-* **Photos** - before/after, with a comment each
-* **Files** - datasheets, receipts, scope captures
-* **Comments** and **Links**
-
-Set the worklog to **Closed** when it is done. When the last one closes, so does the workbook.
-
-## 6. Export it
-
-"Workbooks" tab → **Export to PDF** for the write-up on its own, or **Export to ZIP** to include the original photos and files.
-
-See [Export and your data](Workbooks-Export-and-data).
+What CRT does, and what to do in your first ten minutes with it.
 
 ---
 
-**Next:** [Daily use](Workbooks-Daily-use) — the bar, the editor, and markers on the board
+CRT shows you the schematics, component data and known-good oscilloscope readings for a vintage board, so you can work out what is wrong with the one in front of you.
+
+## 1. Pick your board
+
+Two drop-downs, top left: **Hardware** and **Board**.
+
+The board number is printed on the PCB itself - `250407`, `250469` and so on. Pick the one that matches, because component positions and part numbers differ between revisions of the same machine.
+
+The first launch sets up the data for every board - copied from the installer, then checked against the online source for anything newer - which takes a moment. Newer images keep downloading in the background after CRT has opened.
+
+## 2. Find a component
+
+The list below the drop-downs is every component on the board. Type in the search box under it to narrow it - `U19`, `VIC`, `capacitor`.
+
+**Click one, and it lights up on the schematic.** Click it again to unhighlight.
+
+Two filters narrow the list:
+
+* **Category** - above the list: capacitors, ICs, connectors and so on
+* **Region** - the `PAL` / `NTSC` buttons below the list, where a board has region-specific parts
+
+## 3. Look at the board
+
+The "Schematics" tab is where you will spend your time.
+
+* Mouse wheel (or a trackpad pinch) zooms
+* Drag with the **right** mouse button (or two fingers on a trackpad) to pan - a left-drag on an empty spot draws a trace line of your own instead (see [Schematics](Schematics-tab))
+* The thumbnails down the side switch between schematic images and PCB photos
+* **Click a component on the image** to open its popup - datasheet links, part numbers, local files, and any oscilloscope baseline images
+
+If the board has [KiCad data](KiCad-folder), clicking a pin or a trace highlights the whole copper net it belongs to, across every image.
+
+## 4. The other tabs
+
+| Tab | What it is for |
+| --- | --- |
+| **[Schematics](Schematics-tab)** | The board, its components and its traces |
+| **[Overview](Overview-tab)** | Every component as a list, and a printable bill of materials |
+| **[Resources](Resources-tab)** | Datasheets, service manuals and links for this board |
+| **[Workbooks](Workbooks-tab)** | Record what you find as you repair |
+| **[Oscilloscope](Oscilloscope-tab)** | Drive a network-connected scope |
+| **[Contribute](Contribute-tab)** | Correct or add board data, or add a whole new board |
+| **[Drafts](Drafts-tab)** | Your local edits waiting to be sent in - edit them as a table and submit them for review |
+| **[Maintainer](Maintainer-tab)** | For maintainers only: review and publish what others send in |
+| **[Configuration](Configuration-tab)** | Settings, and the buttons that open your data, workbooks and settings folders |
+| **[Feedback](Feedback-tab)** | Send an issue or a question to the developer |
+| **[About](About-tab)** | Versions, links, and who contributed this board's data |
+
+**Workbooks** and **Oscilloscope** can both be hidden from the "Configuration" tab, if you do not use them. **Drafts** appears once you have a draft - a board you have edited - and **Maintainer** only when "Enable Maintainer tab" is ticked in the "Configuration" tab - it needs a maintainer account.
+
+## 5. Record what you find
+
+The **Workbooks** tab lets you write down each fault as you find it, mark where it is on the schematic, log time and cost, attach photos, and export the finished repair as a PDF or a ZIP to keep or to share.
+
+That is the one feature worth reading about before you need it - see [Workbooks](Workbooks-tab).
+
+## Where next
+
+* [Workbooks](Workbooks-tab) - track a repair from first fault to finished write-up
+* [Synchronize oscilloscope](Synchronize-oscilloscope) - if you have a network-capable scope
+* [MiniPro programmer](MiniPro-programmer) - to test a logic IC out of the board
+* [Contribute data via CRT](Contribute-data-via-CRT) - when you spot something wrong or missing
+
+## If it does not work
+
+| What you see | Almost always means |
+| --- | --- |
+| No hardware in the drop-down | The first data download has not finished, or was blocked - check "Configuration" |
+| Your board revision is not listed | Nobody has contributed it yet - see [Add a new board](Add-new-board-with-KiCad-data) |
+| A component does not highlight | It has no highlight data yet, or the **Region** filter is excluding it |
+| Clicking a trace does nothing | That board has no [KiCad data](KiCad-folder) - not every board does - or **Traces visible** is off |
+| No **Workbooks** or **Oscilloscope** tab | Both can be switched off in "Configuration" - check they are still ticked |
+| No **Drafts** or **Maintainer** tab | **Drafts** shows only once you have a draft; **Maintainer** only with "Enable Maintainer tab" ticked in "Configuration" |
