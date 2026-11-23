@@ -26,13 +26,13 @@ The hardware and board are the names in the two drop-downs ("Commodore 64" and "
 
 The workbook description is deliberately not in the file name - it often holds personal details, on a file you may be about to send to someone.
 
-The file is not opened after export - you get it where you saved it. If an export fails, no file appears and no message is shown - the reason is written to the log ("Configuration" tab -> **Open logs and settings folder**).
+The file is not opened after export - you get it where you saved it. If an export fails, no file appears and a "Something went wrong" card says why; the "Configuration" tab's **Show errors and warnings** lists it too.
 
 ### What the PDF contains
 
 * A header: the workbook description and status, its number, board, when it started (or ended), and the date it was exported.
 * The workbook note, then the totals.
-* One section per schematic, in alphabetical order - the first follows the totals, every later one starts on a new page. Each shows the schematic at full page width with the marked areas drawn on it in their category colours.
+* One section per schematic, in alphabetical order - the first follows the totals, every later one starts on a new page. Each shows the schematic at full page width with the marked areas drawn on it in their category colors.
 * Then each worklog on that schematic: its title, category and state, description, components in scope (finished ones marked "(done)"), work done, comments, links, the names of its attached files, and its photos.
 
 Each photo is shown with its file name and comment, so a recipient can find that exact file in the ZIP. Web links in the text, and the worklog's links, are clickable in the PDF.
@@ -59,13 +59,14 @@ Everything is on your own machine, in a `Workbooks` folder next to your settings
 * Linux: `~/.local/share/Classic-Repair-Toolbox/Workbooks`
 * macOS: `~/Library/Application Support/Classic-Repair-Toolbox/Workbooks`
 
-The "Configuration" tab has a button `Open workbooks folder` that takes you straight there.
+The "Configuration" tab has a button `Open workbooks and devices folder` that takes you straight there.
 
 One folder per workbook, holding everything belonging to it:
 
 ```
 Workbooks/
-├── index.json                  <- bookkeeping (the next workbook number)
+├── index.json                  <- bookkeeping (the next workbook and device numbers)
+├── device_1/                   <- one of your devices - see Devices
 ├── workbook_1/
 │   ├── index.json              <- the workbook
 │   ├── worklog_1/
