@@ -10,9 +10,11 @@ From nothing to a recorded repair.
 
 It is on by default: you have a "Workbooks" tab, and a bar above the tabs.
 
-If you do not see them: "Configuration" tab -> tick **Enable Workbooks tab**.
+If you do not see them: "Configuration" tab -> check **Enable "Workbooks" tab**.
 
-Under the checkbox, "Scope in Workbooks tab:" chooses whether the Workbooks tab lists **Show all workbooks** or **Show only workbooks for selected board**. Start with the default (selected board only).
+Under the checkbox, "Scope in "Workbooks" tab:" chooses which devices and workbooks the tab lists: **Show all workbooks and devices**, **Show only workbooks and devices for selected hardware** (every board of it), or **Show only workbooks and devices for selected board**. Start with the default (selected board only).
+
+Below it, "Sorting of devices in "My devices" list:" orders the devices in the list: **Sort automatically by name** (the default), **Sort automatically by hardware/board/name**, or **Sort manually in list** - then each device is dragged up or down by its handle.
 
 ## 2. Select the board
 
@@ -22,10 +24,11 @@ The workbook belongs to whichever board is selected when you create it, and it c
 
 ## 3. Create the workbook
 
-Click **Create new workbook** in the bar.
+Click **Add workbook** in the bar.
 
 * **Description** - required. The repair, in one line: `Dead C64, no video - top attic find`
 * **Note** - optional. Anything else: how the fault showed itself, where the board came from, etc.
+* **Associate workbook to device** - None, or one of your own machines with this board. **Add device** beside it adds one - see [Devices](Workbooks-Devices).
 
 Click **Create workbook** (or Ctrl+Enter).
 
@@ -39,7 +42,7 @@ One workbook per repair - not per fault. Three faults on the same board is one w
 4. The editor opens. Type a title in the box at the top (it reads "Worklog title") - **Add worklog** stays greyed out until you do.
 5. Click **Add worklog**.
 
-The components your rectangle touched are already ticked under "Components in scope". Untick any that got caught by accident.
+The components your rectangle touched are already checked under "Components in scope". Uncheck any that got caught by accident.
 
 Cancel instead, and nothing at all is written.
 
