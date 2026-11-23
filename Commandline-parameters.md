@@ -4,12 +4,14 @@ Move the data, workbooks or drafts folder elsewhere, and fake an update.
 
 ---
 
-CRT has four commandline parameters:
+CRT has six commandline parameters:
 
 * [--data-root](#--data-root)
 * [--workbooks-root](#--workbooks-root)
 * [--drafts-root](#--drafts-root)
 * [--simulate-update](#--simulate-update)
+* [--demo-notices](#--demo-notices)
+* [--show-tours](#--show-tours)
 
 ## --data-root
 
@@ -26,6 +28,8 @@ Default if you do not use it:
 * Windows: `%LocalAppData%\Classic-Repair-Toolbox\Data`
 * Linux: `~/.local/share/Classic-Repair-Toolbox/Data`
 * macOS: `~/Library/Application Support/Classic-Repair-Toolbox/Data`
+
+CRT 4 keeps its data in the `Data` folder, as CRT 3 did. The first time CRT 4 starts, it renames CRT 3's `Data` folder to `Data CRT 3` and makes a new `Data` folder for its own data. It takes over what you made in CRT 3 - your drafts, boards you added, oscilloscope models you added and oscilloscope captures - and then deletes `Data CRT 3` by itself. If something in it cannot be taken over yet, the folder stays until it can. With `--data-root`, CRT renames and deletes none of these folders.
 
 Good to know:
 
@@ -91,8 +95,19 @@ Shows every kind of notice CRT can put in the bottom-right corner, one after the
 
 The words in the notices are examples: the version, the board and the files are made up. A notice that is already showing for a real reason is left as it is. You can click the buttons and close the notices as usual. "Install" says the update could not be installed, unless there really is an update, or you also use `--simulate-update`.
 
+## --show-tours
+
+Shows the introduction tour of every tab that has one - all but "Resources", "About" and "Maintainer" - the first time you open each tab, every time CRT starts - whether you have seen them before or not. Nothing is remembered, so without the parameter CRT shows only the tours you have not seen.
+
+```
+--show-tours
+--show-tours=3.1.1
+```
+
+With a version number it shows the tours as somebody who last saw them in that version would see them after updating: a tour of what is new since then. A version as new as every part of a tour, or newer, shows nothing for that tab.
+
 ## Which folders am I actually using?
 
-The "Configuration" tab has three buttons - `Open data folder`, `Open workbooks folder` and `Open logs and settings folder` - and each opens the folder CRT is really using. So if you have set one of the parameters above and want to check it took effect, the button is the quickest answer: it opens where the data actually is, not where it would have been by default.
+The "Configuration" tab has three buttons - `Open data folder`, `Open workbooks and devices folder` and `Open logs and settings folder` - and each opens the folder CRT is really using. So if you have set one of the parameters above and want to check it took effect, the button is the quickest answer: it opens where the data actually is, not where it would have been by default.
 
 There is no button for the drafts folder. The log file shows all three near the top: a `Data root is [...]` line, a `Drafts root is [...]` line, and a `Worklog loaded: [...] from [...]` line for the workbooks folder.
